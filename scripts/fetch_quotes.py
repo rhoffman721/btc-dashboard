@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
-"""Fetch STRC and SATA quotes from Nasdaq's public quote API (no key) and write quotes.json.
-Runs server-side (GitHub Actions) because Nasdaq sends no CORS headers for browsers."""
+"""Fetch STRC and SATA quotes and write quotes.json.
+
+Nasdaq's public quote API is primary (no key). CNBC's public quote cache is the
+fallback when Nasdaq errors or returns empty data, the same way the IBIT call
+falls back to Nasdaq when CBOE is blocked. Runs in GitHub Actions because Nasdaq
+sends no CORS headers for browsers.
+"""
 import json, urllib.request, datetime, sys, re
 SYMS = ["STRC", "SATA"]
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 NASDAQ_HDRS = {"User-Agent": UA, "Accept": "application/json",
                "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com"}
+# CBOE's CDN answers 403 (Cloudflare) unless the request looks like their own page.
+CBOE_HDRS = {"User-Agent": UA, "Accept": "application/json",
+             "Origin": "https://www.cboe.com", "Referer": "https://www.cboe.com/"}
 def num(s):
     return float(str(s).replace("$", "").replace(",", "").replace("%", "").replace("+", "")) if s not in (None, "", "N/A", "--") else None
 def quote(sym, assetclass="stocks"):
@@ -32,6 +40,37 @@ def quote(sym, assetclass="stocks"):
         except Exception as e:
             last = e
     raise last if last is not None else RuntimeError(f"{sym}: no quote")
+def quote_cnbc(sym):
+    """Public CNBC quote cache. No key. Used only when Nasdaq fails."""
+    req = urllib.request.Request(
+        "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol"
+        f"?symbols={sym}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json",
+        headers={"User-Agent": UA, "Accept": "application/json"})
+    body = json.load(urllib.request.urlopen(req, timeout=20))
+    rows = ((body.get("FormattedQuoteResult") or {}).get("FormattedQuote")) or []
+    if isinstance(rows, dict):
+        rows = [rows]
+    q = next((r for r in rows if str((r or {}).get("symbol") or "").upper() == sym.upper()), None)
+    price = num((q or {}).get("last"))
+    if not q or not price:
+        raise RuntimeError(f"{sym}: CNBC no last")
+    change, changePct = num(q.get("change")), num(q.get("change_pct"))
+    if str(q.get("changetype") or "").upper() == "DOWN":
+        change = -abs(change) if change is not None else None
+        changePct = -abs(changePct) if changePct is not None else None
+    status = {"REG_MKT": "Open", "POST_MKT": "After Hours", "PRE_MKT": "Pre-Market",
+              "CLOSE": "Closed"}.get(q.get("curmktstatus"), q.get("curmktstatus"))
+    return {"symbol": q.get("symbol") or sym, "name": q.get("name") or sym, "exchange": q.get("exchange"),
+            "price": price, "change": change, "changePct": changePct,
+            "asOf": q.get("last_timedate") or q.get("last_time"),
+            "realTime": str(q.get("realTime")).lower() == "true", "status": status, "source": "CNBC"}
+def stock_quote(sym, assetclass="stocks"):
+    """Nasdaq quote. CNBC if Nasdaq errors or returns an empty quote."""
+    try:
+        return dict(quote(sym, assetclass), source="Nasdaq")
+    except Exception as e:
+        print(f"{sym} (Nasdaq): {e}", file=sys.stderr)
+        return quote_cnbc(sym)
 
 OPT_KEY, OPT_SYM = "IBIT_C50_2028-06", "IBIT280616C00050000"
 def fill_ibit(price, source, change=None, changePct=None, asOf=None):
@@ -46,7 +85,7 @@ def option_quote():
     """IBIT Jun 16 2028 $50 call from CBOE's delayed chain, else Nasdaq's option chain."""
     try:
         req = urllib.request.Request("https://cdn.cboe.com/api/global/delayed_quotes/options/IBIT.json",
-                                     headers={"User-Agent": UA, "Accept": "application/json"})
+                                     headers=CBOE_HDRS)
         d = json.load(urllib.request.urlopen(req, timeout=30))
         u = d["data"]
         fill_ibit(u.get("current_price"), "CBOE", u.get("price_change"), u.get("price_change_percent"),
@@ -73,6 +112,9 @@ def option_quote_nasdaq():
     if row is None:
         raise RuntimeError(f"{OPT_SYM} not in Nasdaq option chain")
     last, bid, ask = num(row.get("c_Last")), num(row.get("c_Bid")), num(row.get("c_Ask"))
+    change = num(row.get("c_Change"))
+    prev = (last - change) if last not in (None, 0) and change is not None else None
+    changePct = round(change / prev * 100, 4) if prev else None
     if last is None and bid is None and ask is None:
         raise RuntimeError(f"{OPT_SYM}: no last/bid/ask")
     m = re.search(r"\$([0-9.,]+)", str((data or {}).get("lastTrade") or ""))
@@ -80,20 +122,20 @@ def option_quote_nasdaq():
     fill_ibit(underlying, "Nasdaq")
     return {"symbol": OPT_SYM, "name": "IBIT Jun 16 '28 $50 Call", "underlying": "IBIT",
             "underlyingPrice": underlying, "strike": 50.0, "expiry": "2028-06-16", "type": "call",
-            "last": last, "lastTradeTime": None, "bid": bid, "ask": ask, "change": num(row.get("c_Change")),
-            "changePct": None, "volume": num(row.get("c_Volume")), "openInterest": num(row.get("c_Openinterest")),
+            "last": last, "lastTradeTime": None, "bid": bid, "ask": ask, "change": change,
+            "changePct": changePct, "volume": num(row.get("c_Volume")), "openInterest": num(row.get("c_Openinterest")),
             "iv": None, "asOfUtc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "delayed": "15-min delayed (Nasdaq)", "source": "Nasdaq"}
 out = {"fetchedUtc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "source": "Nasdaq", "quotes": {}}
 for s in SYMS:
     try:
-        out["quotes"][s] = quote(s)
+        out["quotes"][s] = stock_quote(s)
     except Exception as e:
         print(f"{s}: {e}", file=sys.stderr)
-try:  # IBIT: Nasdaq stock quote (ETF class no longer resolves); option chain underlying is the fallback
-    out["quotes"]["IBIT"] = dict(quote("IBIT", "stocks"), source="Nasdaq")
+try:  # IBIT: Nasdaq, then CNBC; option-chain underlying fills it if both fail
+    out["quotes"]["IBIT"] = stock_quote("IBIT", "stocks")
 except Exception as e:
-    print(f"IBIT (Nasdaq): {e}", file=sys.stderr)
+    print(f"IBIT: {e}", file=sys.stderr)
 try:
     out["quotes"][OPT_KEY] = option_quote()
 except Exception as e:  # fail soft: stocks still get written
