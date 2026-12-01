@@ -1,39 +1,41 @@
 name: Update stock quotes
 on:
-  schedule:
-    - cron: "*/5 * * * 1-5"   # every 5 min on weekdays (GitHub may delay runs)
   workflow_dispatch:
+  # A push of this workflow (or the session script) starts the cash-session loop
+  # immediately. Quote commits use the Actions token, which does not re-trigger push.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/quotes.yml
+      - scripts/refresh_session.sh
+  schedule:
+    # Watchdogs only. GitHub drops */5 on this repo (runs land about hourly, and
+    # sometimes many hours late). These off-peak ticks restart the loop if it died.
+    # 9:32 starts the session; the later ones cover a dead loop. Times are ET, so
+    # DST does not shift them.
+    - cron: '32 9 * * 1-5'
+      timezone: America/New_York
+    - cron: '37 10 * * 1-5'
+      timezone: America/New_York
+    - cron: '7 12 * * 1-5'
+      timezone: America/New_York
+    - cron: '17 14 * * 1-5'
+      timezone: America/New_York
+    - cron: '27 15 * * 1-5'
+      timezone: America/New_York
 permissions:
   contents: write
-concurrency: quotes
+  actions: write
+concurrency:
+  group: quotes
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/fetch_quotes.py
-      - name: Commit if changed
-        run: |
-          cp quotes.json /tmp/quotes.json
-          git config user.name "quotes-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Node and Bitaxe stats land on main every few minutes. This job checks out
-          # the SHA from when the run was queued, so a plain push is rejected and the
-          # fresh quotes.json never publishes. Commit it on top of latest main.
-          for i in 1 2 3 4 5 6; do
-            git fetch --depth=1 origin main
-            git checkout -B main origin/main
-            cp /tmp/quotes.json quotes.json
-            git add quotes.json
-            if git diff --cached --quiet; then
-              echo "quotes.json unchanged"
-              exit 0
-            fi
-            git commit -m "Update quotes"
-            if git push origin HEAD:main; then
-              exit 0
-            fi
-            echo "push rejected, retry $i" >&2
-            sleep $((i * 2))
-          done
-          exit 1
+      - name: Refresh quotes through the US cash session
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/refresh_session.sh
