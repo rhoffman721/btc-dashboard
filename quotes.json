@@ -1,15 +1,15 @@
 {
- "fetchedUtc": "2026-12-02T16:44:41Z",
+ "fetchedUtc": "2026-12-02T16:51:50Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
    "symbol": "STRC",
    "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
    "exchange": "NASDAQ-GS",
-   "price": 99.04,
-   "change": 0.36,
-   "changePct": 0.36,
-   "asOf": "Dec 2, 2026 11:44 AM ET",
+   "price": 98.995,
+   "change": 0.315,
+   "changePct": 0.32,
+   "asOf": "Dec 2, 2026 11:51 AM ET",
    "realTime": true,
    "status": "Open",
    "source": "Nasdaq"
@@ -21,7 +21,7 @@
    "price": 90.655,
    "change": 0.1652,
    "changePct": 0.18,
-   "asOf": "Dec 2, 2026 11:44 AM ET",
+   "asOf": "Dec 2, 2026 11:51 AM ET",
    "realTime": true,
    "status": "Open",
    "source": "Nasdaq"
@@ -30,10 +30,10 @@
    "symbol": "IBIT",
    "name": "iShares Bitcoin Trust ETF",
    "exchange": "NASDAQ-GM",
-   "price": 33.78,
-   "change": -0.41,
-   "changePct": -1.2,
-   "asOf": "Dec 2, 2026 11:44 AM ET",
+   "price": 33.9577,
+   "change": -0.2323,
+   "changePct": -0.68,
+   "asOf": "Dec 2, 2026 11:51 AM ET",
    "realTime": true,
    "status": "Open",
    "source": "Nasdaq"
@@ -42,7 +42,7 @@
    "symbol": "IBIT280616C00050000",
    "name": "IBIT Jun 16 '28 $50 Call",
    "underlying": "IBIT",
-   "underlyingPrice": 33.695,
+   "underlyingPrice": 33.68,
    "strike": 50.0,
    "expiry": "2028-06-16",
    "type": "call",
@@ -55,7 +55,7 @@
    "volume": 0.0,
    "openInterest": 9159.0,
    "iv": 0.4952,
-   "asOfUtc": "2026-12-02 16:44:30",
+   "asOfUtc": "2026-12-02 16:51:30",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
