@@ -1,0 +1,20 @@
+name: Update S&P 500 history
+on:
+  schedule:
+    - cron: "30 22 * * 1-5"   # 22:30 UTC weekdays, after the US cash close
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sp500
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch_sp500.py
+      - name: Commit if changed
+        run: |
+          git config user.name "quotes-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sp500.json
+          git diff --cached --quiet || (git commit -m "Update S&P 500 history" && git push)

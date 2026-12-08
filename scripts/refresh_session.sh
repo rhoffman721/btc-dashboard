@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
-# Refresh quotes.json through the US cash session (9:30–16:05 America/New_York, weekdays).
+# Refresh quotes.json through the US cash session (9:30–16:05 America/New_York,
+# weekdays) and keep a chain alive until the next one.
 #
-# GitHub does not honor this repo's */5 schedule: the last 100 runs were all at
-# least 50 minutes apart (median about 63). A job therefore loops here, about
-# every 8 minutes, instead of waiting for cron. It stops at 5.5 hours (under the
-# 6-hour runner limit) and dispatches the same workflow to continue, unless
-# another run is already waiting. Outside the session it refreshes once.
+# GitHub's scheduler delivered this repo's America/New_York crons 6–13 hours
+# late on Dec 4, 7, and 8 2026, so every run started after the close, took the
+# old "one refresh and exit" path, and the cash-session loop never started.
+# workflow_dispatch is not delayed. This job therefore waits until the next
+# 9:30 ET if it has to, loops until 16:05, and dispatches itself to continue
+# before the 6-hour runner limit. The UTC crons are only watchdogs for a chain
+# that has died.
 set -uo pipefail
 
 INTERVAL=420          # 7 minutes between refreshes; fetch and push add about a minute
@@ -21,6 +24,29 @@ in_session() {
   day=$(dow)
   now=$((10#$(hm)))
   [ "$day" -le 5 ] && [ "$now" -ge 930 ] && [ "$now" -lt 1605 ]
+}
+
+# Seconds until the next weekday 9:30 ET. During the session this is tomorrow's open.
+seconds_until_open() {
+  python3 - <<'PY'
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+ET = ZoneInfo("America/New_York")
+now = datetime.now(ET)
+
+def at_open(day):
+    return datetime(day.year, day.month, day.day, 9, 30, tzinfo=ET)
+
+if now.weekday() < 5:
+    op = at_open(now.date())
+    if now < op:
+        print(max(0, int((op - now).total_seconds())))
+        raise SystemExit
+day = now.date() + timedelta(days=1)
+while day.weekday() >= 5:
+    day += timedelta(days=1)
+print(max(0, int((at_open(day) - now).total_seconds())))
+PY
 }
 
 publish() {
@@ -66,30 +92,60 @@ handoff() {
   echo "dispatched a continuation"
 }
 
+run_session() {
+  local n=0
+  while in_session && [ "$n" -lt 50 ] && [ $((SECONDS - start)) -lt "$MAX_RUN" ]; do
+    n=$((n + 1))
+    echo "refresh $n at $(TZ=America/New_York date)"
+    publish || true
+    if ! in_session || [ "$n" -ge 50 ] || [ $((SECONDS - start)) -ge "$MAX_RUN" ]; then
+      break
+    fi
+    sleep "$INTERVAL"
+  done
+  echo "session loop stopped after $n refreshes"
+}
+
 git config user.name "quotes-bot"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-if ! in_session; then
-  echo "outside the cash session ($(TZ=America/New_York date)); one refresh"
-  publish || true
-  exit 0
-fi
-
 start=$SECONDS
-n=0
-while in_session && [ "$n" -lt 50 ] && [ $((SECONDS - start)) -lt "$MAX_RUN" ]; do
-  n=$((n + 1))
-  echo "refresh $n at $(TZ=America/New_York date)"
-  publish || true
-  if ! in_session || [ "$n" -ge 50 ] || [ $((SECONDS - start)) -ge "$MAX_RUN" ]; then
-    break
+need_outside_publish=1
+for _guard in 1 2 3 4 5 6 7 8; do
+  if in_session; then
+    need_outside_publish=1
+    run_session
+    if in_session; then
+      echo "still in session after the runner budget; handing off"
+      handoff || exit 1
+      exit 0
+    fi
+    echo "cash session over after this runner"
   fi
-  sleep "$INTERVAL"
+  if [ "$need_outside_publish" -eq 1 ]; then
+    echo "outside the cash session ($(TZ=America/New_York date)); one refresh, then wait for the next open"
+    publish || true
+    need_outside_publish=0
+  fi
+  wait_s=$(seconds_until_open)
+  rem=$((MAX_RUN - (SECONDS - start)))
+  echo "next open in ${wait_s}s, runner budget left ${rem}s"
+  if [ "$rem" -lt 60 ]; then
+    echo "runner budget nearly spent; handing off"
+    handoff || exit 1
+    exit 0
+  fi
+  if [ "$wait_s" -le 2 ]; then
+    sleep 2
+    continue
+  fi
+  if [ "$wait_s" -ge $((rem - 30)) ]; then
+    echo "next open is beyond this runner; handing off"
+    handoff || exit 1
+    exit 0
+  fi
+  echo "sleeping ${wait_s}s until the cash session"
+  sleep "$wait_s"
 done
-
-if in_session; then
-  echo "still in session after $n refreshes; handing off"
-  handoff || exit 1
-else
-  echo "cash session over after $n refreshes"
-fi
+echo "wait loop ended; handing off"
+handoff || exit 1

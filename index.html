@@ -23,7 +23,7 @@ footer{color:var(--mut);font-size:12px;margin-top:8px;line-height:1.6}code{color
 main{max-width:980px}
 .tk{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.tk b{font-size:15px;letter-spacing:.5px}.nm{color:var(--mut);font-size:11px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.qp{font-size:24px;font-weight:700;margin-top:6px}.qc{font-size:14px;font-weight:600;margin-top:2px}.stocks .card{padding:14px 18px}#node-card a.pq{display:block;color:inherit;text-decoration:none;cursor:pointer}#node-card a.pq:hover,#node-card a.pq:focus-visible{color:inherit;background:#1b2333}#node-card a.pq:focus-visible{outline:2px solid var(--acc);outline-offset:2px}.bxdot{width:8px;height:8px;border-radius:50%;background:var(--mut);flex:0 0 auto;display:inline-block;align-self:center}.bxdot.ok{background:var(--up)}.bxdot.bad{background:var(--dn)}#node-card .qp.dim{color:var(--mut)}#node-card .pupd.stale{color:var(--dn);opacity:1}.lgd{margin-top:12px;border-top:1px solid var(--line)}.lgd>summary{list-style:none;cursor:pointer;user-select:none;display:flex;align-items:center;gap:8px;padding:10px 2px 2px;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--mut)}.lgd>summary::-webkit-details-marker{display:none}.lgd>summary::before{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}.lgd[open]>summary::before{transform:rotate(45deg)}.lgd>summary:hover{color:#e6edf3}.lgd .clegend{margin-top:8px}.clegend{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:11px;color:var(--mut)}.clegend span{display:inline-flex;align-items:center;white-space:nowrap}.clegend i{display:inline-block;width:18px;margin-right:6px}.clegend i.bx{width:12px;height:10px}.pqrow{display:grid;grid-template-columns:1fr 1fr;gap:0}.pq{min-width:0;padding-right:14px}.pq+.pq{padding:0 0 0 14px;border-left:1px solid var(--line)}@media(max-width:520px){.pqrow{grid-template-columns:1fr}.pq{padding:0}.pq+.pq{border-left:0;border-top:1px solid var(--line);padding:10px 0 0;margin-top:10px}}.ul{font-size:16px;font-weight:600;margin-top:8px;padding-bottom:6px;border-bottom:1px solid var(--line)}.ul small{font-size:13px;margin-left:6px}
 .cagr-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.cagr{width:100%;min-width:340px;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}.cagr th{text-align:right;padding:7px 10px;border-bottom:1px solid var(--line);color:var(--mut);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}.cagr td{text-align:right;padding:7px 10px;border-bottom:1px solid #21262d;white-space:nowrap}.cagr th:first-child,.cagr td:first-child{text-align:left}.cagr td.c{color:var(--acc);font-weight:600}.cagr td.a{font-weight:600}.cagr td.a.up{color:var(--up)}.cagr td.a.dn{color:var(--dn)}.cagr td.na{color:var(--mut);font-weight:400}.cagr tr.cur td{background:#1b2333}.cagr tr.cur td:first-child{box-shadow:inset 3px 0 0 var(--acc)}.cagr tbody tr:last-child td{border-bottom:0}@media(max-width:600px){.cagr{font-size:13px}.cagr{min-width:0;font-size:12px}.cagr th,.cagr td{padding:6px 4px}.cagr th{font-size:10px;letter-spacing:.2px;white-space:normal;vertical-align:bottom}}
-.pupd{color:var(--mut);font-size:11px;margin-top:4px;line-height:1.3;min-height:14px;font-variant-numeric:tabular-nums;opacity:.85}.pupd.stale{opacity:.5}
+.pupd{color:var(--mut);font-size:11px;margin-top:4px;line-height:1.3;min-height:14px;font-variant-numeric:tabular-nums;opacity:.85}.pupd.stale{opacity:.5}.quote-stale{color:var(--acc)}.pupd.quote-stale{opacity:1}
 #smarel.up,#floorrel.up,#projrel.up{color:var(--up)}#smarel.dn,#floorrel.dn,#projrel.dn{color:var(--dn)}
 </style>
 </head>
@@ -37,18 +37,18 @@ main{max-width:980px}
   <div class="pupd" id="pupd" data-ts-marker="price-updated-v1"></div>
 </div>
 <div class="grid stocks">
-  <div class="card"><div class="lbl" style="margin-bottom:8px">Preferred stocks</div><div class="pqrow"><div class="pq" id="q-STRC"><div class="tk"><b>STRC</b><span class="sub" style="font-size:11px" data-f="st"></span></div><div class="nm" data-f="nm">Strategy Inc · Stretch preferred</div><div class="qp" data-f="p">—</div><div class="qc" data-f="c">Loading…</div></div><div class="pq" id="q-SATA"><div class="tk"><b>SATA</b><span class="sub" style="font-size:11px" data-f="st"></span></div><div class="nm" data-f="nm">Strive, Inc. · Series A preferred</div><div class="qp" data-f="p">—</div><div class="qc" data-f="c">Loading…</div></div></div></div>
+  <div class="card"><div class="lbl" style="margin-bottom:8px">Preferred stocks</div><div class="pqrow"><div class="pq" id="q-STRC"><div class="tk"><b>STRC</b><span class="sub" style="font-size:11px" data-f="st"></span></div><div class="nm" data-f="nm">Strategy Inc · Stretch preferred</div><div class="qp" data-f="p">—</div><div class="qc" data-f="c">Loading…</div></div><div class="pq" id="q-SATA"><div class="tk"><b>SATA</b><span class="sub" style="font-size:11px" data-f="st"></span></div><div class="nm" data-f="nm">Strive, Inc. · Series A preferred</div><div class="qp" data-f="p">—</div><div class="qc" data-f="c">Loading…</div></div></div><div class="pupd" id="pref-upd"></div></div>
   <div class="card" id="node-card" data-node-card="v1"><div class="pqrow"><a class="pq" id="node-link" href="node.html"><div class="tk"><b>Node</b><span class="sub" style="font-size:11px" id="node-flag"></span></div><div class="qp" id="node-sync">—</div><div class="sub" id="node-blocks">Loading…</div><div class="sub" id="node-peers"></div><div class="pupd" id="node-upd" data-node-updated="v1"></div></a><a class="pq" id="bitaxe-sum" href="bitaxe.html" data-bitaxe="v2"><div class="tk"><b>Bitaxe</b><i class="bxdot" id="bx-dot" aria-hidden="true"></i></div><div class="qp" id="bx-hr">Loading…</div><div class="sub" id="bx-temp"></div><div class="sub" id="bx-diff"></div><div class="pupd" id="bx-upd" data-node-updated="v1"></div></a></div></div>
-  <div class="card" id="q-OPT"><div class="tk"><b>IBIT Jun 16 '28 $50 Call</b><span class="sub" style="font-size:11px">15-min delayed</span></div><div class="nm" data-f="nm">IBIT280616C00050000 · iShares Bitcoin Trust</div><div class="ul" data-f="ul">IBIT —</div><div class="nm" data-f="uls" style="white-space:normal"></div><div class="qp" data-f="p">—</div><div class="qc" data-f="c">Loading…</div><div class="nm" data-f="ba"></div></div>
+  <div class="card" id="q-OPT"><div class="tk"><b>IBIT Jun 16 '28 $50 Call</b><span class="sub" style="font-size:11px">15-min delayed</span></div><div class="nm" data-f="nm">IBIT280616C00050000 · iShares Bitcoin Trust</div><div class="ul" data-f="ul">IBIT —</div><div class="nm" data-f="uls" style="white-space:normal"></div><div class="qp" data-f="p">—</div><div class="qc" data-f="c">Loading…</div><div class="nm" data-f="ba"></div><div class="pupd" id="opt-upd"></div></div>
 </div>
 <div class="grid">
   <div class="card" data-projection-card="v1"><div class="lbl">Projection</div><div class="big" id="proj">—</div><div class="sub" id="projrel"></div></div>
   <div class="card" data-floor-card="v1"><div class="lbl">Power-law floor</div><div class="big" id="floor">—</div><div class="sub" id="floorrel"></div></div>
   <div class="card" data-sma-card="v1"><div class="lbl">200-day SMA</div><div class="big" id="sma200">—</div><div class="sub" id="smarel"></div></div>
 </div>
-<div class="card" data-chart2="v1" data-chart-order="v1"><div class="lbl" style="margin-bottom:10px">Oct 2026 – Nov 2029 vs. power law (log scale) · hover for values</div><div class="hoverbar" id="hoverbar2"><span class="hb-hint">Hover or tap the chart for values</span></div><div class="chart"><canvas id="chart2"></canvas></div><details class="lgd"><summary>Legend</summary><div class="clegend"><span><i style="border-top:2px solid #e6edf3"></i>BTC daily close (USD)</span><span data-chart2-path="v2"><i style="border-top:2px solid #ff79c6"></i><span id="pathlgd">Projection</span></span><span><i style="border-top:2px solid #2aa198"></i>200-day SMA</span><span><i style="border-top:2px solid #f7931a"></i>Power-law fair value: 1.0117e-17 × d^5.82</span><span><i style="border-top:2px solid #58a6ff"></i>Power-law floor: fair value × 0.42</span><span><i style="border-top:2px dashed #a371f7"></i>Plan C floor (approx. 1st percentile)</span><span><i style="border-top:2px solid #f85149"></i>Upper bound (2.4x fair value)</span><span><i style="border-top:2px dashed #f7931a99"></i>Fair value — projection</span><span><i style="border-top:2px dashed #58a6ff99"></i>Floor — projection</span><span><i style="border-top:2px dashed #f8514999"></i>Upper bound — projection</span><span><i style="border-top:1px solid #b1bac4"></i>Current BTC price (live)</span><span><i style="border-top:2px dashed #a371f7"></i>Floor hits $100k (Feb 14, 2028)</span><span><i style="width:8px;height:8px;background:#ffd700;transform:rotate(45deg);margin:0 10px 0 4px"></i>Bitcoin halving (Apr 2028 estimated)</span><span><i class="bx" style="background:rgba(63,185,80,0.35)"></i>Bull phase (halving → 18 months, and 30 months → next halving)</span><span><i class="bx" style="background:rgba(248,81,73,0.35)"></i>Bear phase (18 → 30 months)</span></div></details></div>
-<div class="card"><div class="lbl" style="margin-bottom:10px">Price history since 2020 vs. power law (log scale) · hover for values</div><div class="hoverbar" id="hoverbar"><span class="hb-hint">Hover or tap the chart for values</span></div><div class="chart"><canvas id="chart"></canvas></div><details class="lgd"><summary>Legend</summary><div class="clegend"><span><i style="border-top:2px solid #e6edf3"></i>BTC daily close (USD)</span><span data-chart1-qqq="v1" title="Invesco QQQ Trust. Dividend-adjusted daily closes (total return), scaled to equal BTC on Jan 2, 2020. Ends at the latest close."><i style="border-top:2px solid #8be9fd"></i>QQQ (scaled to BTC, Jan 2, 2020)</span><span><i style="border-top:2px solid #2aa198"></i>200-day SMA</span><span><i style="border-top:2px solid #f7931a"></i>Power-law fair value: 1.0117e-17 × d^5.82</span><span><i style="border-top:2px solid #58a6ff"></i>Power-law floor: fair value × 0.42</span><span><i style="border-top:2px dashed #a371f7"></i>Plan C floor (approx. 1st percentile)</span><span><i style="border-top:2px solid #f85149"></i>Upper bound (2.4x fair value)</span><span><i style="border-top:2px dashed #f7931a99"></i>Fair value — projection</span><span><i style="border-top:2px dashed #58a6ff99"></i>Floor — projection</span><span><i style="border-top:2px dashed #f8514999"></i>Upper bound — projection</span><span><i style="border-top:1px solid #b1bac4"></i>Current BTC price (live)</span><span><i style="border-top:2px dashed #a371f7"></i>Floor hits $100k (Feb 14, 2028)</span><span><i style="width:8px;height:8px;background:#ffd700;transform:rotate(45deg);margin:0 10px 0 4px"></i>Bitcoin halving (Apr 2028 estimated)</span><span><i class="bx" style="background:rgba(63,185,80,0.35)"></i>Bull phase (halving → 18 months, and 30 months → next halving)</span><span><i class="bx" style="background:rgba(248,81,73,0.35)"></i>Bear phase (18 → 30 months)</span></div></details></div>
-<div class="card" data-chart3="v1"><div class="lbl" style="margin-bottom:10px">Oct 2022 – Nov 2025 vs. power law (log scale) · hover for values</div><div class="hoverbar" id="hoverbar3"><span class="hb-hint">Hover or tap the chart for values</span></div><div class="chart"><canvas id="chart3"></canvas></div><details class="lgd"><summary>Legend</summary><div class="clegend"><span><i style="border-top:2px solid #e6edf3"></i>BTC daily close (USD)</span><span data-chart3-qqq="v1" title="Invesco QQQ Trust. Dividend-adjusted daily closes (total return), scaled to equal BTC on Oct 3, 2022. Ends Oct 31, 2025."><i style="border-top:2px solid #8be9fd"></i>QQQ (scaled to BTC, Oct 3, 2022)</span><span><i style="border-top:2px solid #ff79c6"></i><span id="pathlgd3">Projection</span></span><span><i style="border-top:2px solid #2aa198"></i>200-day SMA</span><span><i style="border-top:2px solid #f7931a"></i>Power-law fair value: 1.0117e-17 × d^5.82</span><span><i style="border-top:2px solid #58a6ff"></i>Power-law floor: fair value × 0.42</span><span><i style="border-top:2px dashed #a371f7"></i>Plan C floor (approx. 1st percentile)</span><span><i style="border-top:2px solid #f85149"></i>Upper bound (2.4x fair value)</span><span data-chart3-ath="v1"><i style="border-top:2px dashed #e3b341"></i><span id="athlgd3">All-time high (2025)</span></span><span><i style="width:8px;height:8px;background:#ffd700;transform:rotate(45deg);margin:0 10px 0 4px"></i>Bitcoin halving (Apr 20, 2024)</span><span><i class="bx" style="background:rgba(63,185,80,0.35)"></i>Bull phase (halving → 18 months, and 30 months → next halving)</span><span><i class="bx" style="background:rgba(248,81,73,0.35)"></i>Bear phase (18 → 30 months)</span></div></details></div>
+<div class="card" data-chart2="v1" data-chart-order="v1"><div class="lbl" style="margin-bottom:10px">Oct 2026 – Nov 2029 vs. power law (log scale) · hover for values</div><div class="hoverbar" id="hoverbar2"><span class="hb-hint">Hover or tap the chart for values</span></div><div class="chart"><canvas id="chart2"></canvas></div><details class="lgd"><summary>Legend</summary><div class="clegend"><span><i style="border-top:2px solid #e6edf3"></i>BTC daily close (USD)</span><span data-chart2-spx="v1" title="S&amp;P 500 (^GSPC) daily closes, scaled to equal BTC on this chart's anchor date."><i style="border-top:2px solid #c3e88d"></i><span data-nm>S&amp;P 500 (scaled to BTC)</span></span><span data-chart2-path="v2"><i style="border-top:2px solid #ff79c6"></i><span id="pathlgd">Projection</span></span><span><i style="border-top:2px solid #2aa198"></i>200-day SMA</span><span><i style="border-top:2px solid #f7931a"></i>Power-law fair value: 1.0117e-17 × d^5.82</span><span><i style="border-top:2px solid #58a6ff"></i>Power-law floor: fair value × 0.42</span><span><i style="border-top:2px solid #f85149"></i>Upper bound (2.4x fair value)</span><span><i style="border-top:2px dashed #f7931a99"></i>Fair value — projection</span><span><i style="border-top:2px dashed #58a6ff99"></i>Floor — projection</span><span><i style="border-top:2px dashed #f8514999"></i>Upper bound — projection</span><span><i style="border-top:1px solid #b1bac4"></i>Current BTC price (live)</span><span><i style="border-top:2px dashed #a371f7"></i>Floor hits $100k (Feb 14, 2028)</span><span><i style="width:8px;height:8px;background:#ffd700;transform:rotate(45deg);margin:0 10px 0 4px"></i>Bitcoin halving (Apr 2028 estimated)</span><span><i class="bx" style="background:rgba(63,185,80,0.35)"></i>Bull phase (halving → 18 months, and 30 months → next halving)</span><span><i class="bx" style="background:rgba(248,81,73,0.35)"></i>Bear phase (18 → 30 months)</span></div></details></div>
+<div class="card"><div class="lbl" style="margin-bottom:10px">Price history since 2020 vs. power law (log scale) · hover for values</div><div class="hoverbar" id="hoverbar"><span class="hb-hint">Hover or tap the chart for values</span></div><div class="chart"><canvas id="chart"></canvas></div><details class="lgd"><summary>Legend</summary><div class="clegend"><span><i style="border-top:2px solid #e6edf3"></i>BTC daily close (USD)</span><span data-chart1-qqq="v1" title="Invesco QQQ Trust. Dividend-adjusted daily closes (total return), scaled to equal BTC on Jan 2, 2020. Ends at the latest close."><i style="border-top:2px solid #8be9fd"></i>QQQ (scaled to BTC, Jan 2, 2020)</span><span data-chart1-spx="v1" title="S&amp;P 500 (^GSPC) daily closes, scaled to equal BTC on this chart's anchor date."><i style="border-top:2px solid #c3e88d"></i><span data-nm>S&amp;P 500 (scaled to BTC)</span></span><span><i style="border-top:2px solid #2aa198"></i>200-day SMA</span><span><i style="border-top:2px solid #f7931a"></i>Power-law fair value: 1.0117e-17 × d^5.82</span><span><i style="border-top:2px solid #58a6ff"></i>Power-law floor: fair value × 0.42</span><span><i style="border-top:2px solid #f85149"></i>Upper bound (2.4x fair value)</span><span><i style="border-top:2px dashed #f7931a99"></i>Fair value — projection</span><span><i style="border-top:2px dashed #58a6ff99"></i>Floor — projection</span><span><i style="border-top:2px dashed #f8514999"></i>Upper bound — projection</span><span><i style="border-top:1px solid #b1bac4"></i>Current BTC price (live)</span><span><i style="border-top:2px dashed #a371f7"></i>Floor hits $100k (Feb 14, 2028)</span><span><i style="width:8px;height:8px;background:#ffd700;transform:rotate(45deg);margin:0 10px 0 4px"></i>Bitcoin halving (Apr 2028 estimated)</span><span><i class="bx" style="background:rgba(63,185,80,0.35)"></i>Bull phase (halving → 18 months, and 30 months → next halving)</span><span><i class="bx" style="background:rgba(248,81,73,0.35)"></i>Bear phase (18 → 30 months)</span></div></details></div>
+<div class="card" data-chart3="v1"><div class="lbl" style="margin-bottom:10px">Oct 2022 – Nov 2025 vs. power law (log scale) · hover for values</div><div class="hoverbar" id="hoverbar3"><span class="hb-hint">Hover or tap the chart for values</span></div><div class="chart"><canvas id="chart3"></canvas></div><details class="lgd"><summary>Legend</summary><div class="clegend"><span><i style="border-top:2px solid #e6edf3"></i>BTC daily close (USD)</span><span data-chart3-qqq="v1" title="Invesco QQQ Trust. Dividend-adjusted daily closes (total return), scaled to equal BTC on Oct 3, 2022. Ends Oct 31, 2025."><i style="border-top:2px solid #8be9fd"></i>QQQ (scaled to BTC, Oct 3, 2022)</span><span data-chart3-spx="v1" title="S&amp;P 500 (^GSPC) daily closes, scaled to equal BTC on this chart's anchor date."><i style="border-top:2px solid #c3e88d"></i><span data-nm>S&amp;P 500 (scaled to BTC)</span></span><span><i style="border-top:2px solid #ff79c6"></i><span id="pathlgd3">Projection</span></span><span><i style="border-top:2px solid #2aa198"></i>200-day SMA</span><span><i style="border-top:2px solid #f7931a"></i>Power-law fair value: 1.0117e-17 × d^5.82</span><span><i style="border-top:2px solid #58a6ff"></i>Power-law floor: fair value × 0.42</span><span><i style="border-top:2px solid #f85149"></i>Upper bound (2.4x fair value)</span><span data-chart3-ath="v1"><i style="border-top:2px dashed #e3b341"></i><span id="athlgd3">All-time high (2025)</span></span><span><i style="width:8px;height:8px;background:#ffd700;transform:rotate(45deg);margin:0 10px 0 4px"></i>Bitcoin halving (Apr 20, 2024)</span><span><i class="bx" style="background:rgba(63,185,80,0.35)"></i>Bull phase (halving → 18 months, and 30 months → next halving)</span><span><i class="bx" style="background:rgba(248,81,73,0.35)"></i>Bear phase (18 → 30 months)</span></div></details></div>
 <div class="card"><div class="lbl" style="margin-bottom:10px">BTC → IBIT price map</div>
 <div class="sub" id="mapnote" style="margin-bottom:10px">Waiting for live BTC and IBIT prices…</div>
 <table id="maptbl" style="width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums"><thead><tr><th style="text-align:left;padding:6px 8px;border-bottom:1px solid #2a3140;color:#8b95a7;font-weight:500">If BTC is</th><th style="text-align:right;padding:6px 8px;border-bottom:1px solid #2a3140;color:#8b95a7;font-weight:500">IBIT would be about</th></tr></thead><tbody id="mapbody"></tbody></table></div>
@@ -57,7 +57,8 @@ main{max-width:980px}
   <div>Last updated: <span id="upd">—</span> · source: <span id="src">—</span> · refreshes every 60 s</div>
   <div>History: daily USD price from blockchain.com (chart shows 2020‑01‑01 onward; 200‑day SMA computed from full history) + CoinGecko for recent days. Dashed lines = projection beyond today to 2030‑12‑31.</div>
   <div>QQQ: Invesco QQQ Trust daily closes from Nasdaq in qqq.json, refreshed weekdays after the US close. Both QQQ lines are dividend-adjusted (total return). The 2020–2030 chart is scaled to BTC’s Jan 2, 2020 close and stops at the latest QQQ close. The Oct 2022–Nov 2025 chart is scaled to BTC’s Oct 3, 2022 close and stops at Oct 31, 2025.</div>
-  <div>Stocks: Nasdaq quote data in quotes.json, refreshed about every 10 minutes on weekdays from 9:30am to 4:00pm ET; IBIT option: CBOE public delayed quotes (15-min delayed), same file; <span id="qupd">—</span>.</div>
+  <div>S&amp;P 500: ^GSPC daily closes (the price index, not a total return) from CBOE in sp500.json, refreshed weekdays after the US close. Each chart scales the line to BTC’s close on that chart’s first date with data and stops at the latest close inside the chart. The Oct 2026–Nov 2029 line runs only through today.</div>
+  <div>Stocks: STRC, SATA, and IBIT refresh every 60 s from CNBC in the browser, and from quotes.json when that fails. quotes.json is refreshed through the US cash session (about every 8 minutes, 9:30am–4:00pm ET). IBIT option: CBOE 15-min delayed chain in that file (Nasdaq if CBOE is blocked); <span id="qupd">—</span>.</div>
   <div>Power law (Santostasi / Giovannetti), d = days since genesis block 2009‑01‑03:
   fair value = <code>1.0117×10<sup>−17</sup> × d<sup>5.82</sup></code>; floor = <code>fair value × 0.42</code> (standard power law as published by BGeometrics / bitcoinfairprice.com). Model is descriptive, not a forecast or financial advice.</div>
   <div><a href="node.html" style="color:inherit">My node</a></div>
@@ -120,7 +121,8 @@ const plv=(t,k)=>k*1.0117e-17*((t-GEN)/DAY)**5.82;
 let chart,chart2,chart3,PATHS={},ATH={},hist=[];
 async function initChart(){
  try{hist=await j('history.json')}catch(e){console.warn('history',e)}
- let qqqFile=null;try{qqqFile=await j('qqq.json')}catch(e){console.warn('qqq',e)}
+ let qqqFile=null,spxFile=null;try{qqqFile=await j('qqq.json')}catch(e){console.warn('qqq',e)}
+ try{spxFile=await j('sp500.json')}catch(e){console.warn('spx',e)}
  renderCagr();
  try{const d=await j('https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=90&interval=daily');
   const last=hist.length?hist[hist.length-1][0]:0;
@@ -130,29 +132,47 @@ async function initChart(){
  for(let t=start;t<now;t+=7*DAY)past.push(t);past.push(now);
  for(let t=now;t<end;t+=14*DAY)fut.push(t);fut.push(end);
  const line=(ts,b)=>ts.map(t=>({x:t,y:plv(t,b)}));
- const PLANC_MULT = 0.3665; // approx Plan C 1st percentile, calibrated to ~$59.4k on 2026-11-24
  const FV='#f7931a',FL='#58a6ff',UB='#f85149';
  const ds=[
   {label:'BTC daily close (USD)',data:hist.filter(([x])=>x>=start).map(([x,y])=>({x,y})),borderColor:'#e6edf3',borderWidth:1.2,pointRadius:0},
   {label:'Power-law fair value: 1.0117e-17 × d^5.82',data:line(past,1),borderColor:FV,borderWidth:1.8,pointRadius:0},
   {label:'Power-law floor: fair value × 0.42',data:line(past,0.42),borderColor:FL,borderWidth:1.8,pointRadius:0},
-  {label:'Plan C floor (approx. 1st percentile)',data:line(past,PLANC_MULT),borderColor:'#a371f7',borderWidth:1.8,pointRadius:0,borderDash:[4,3]},
   {label:'Upper bound (2.4x fair value)',data:line(past,2.4),borderColor:UB,borderWidth:1.8,pointRadius:0},
   {label:'Fair value — projection',data:line(fut,1),borderColor:FV+'99',borderDash:[6,5],borderWidth:1.6,pointRadius:0},
   {label:'Floor — projection',data:line(fut,0.42),borderColor:FL+'99',borderDash:[6,5],borderWidth:1.6,pointRadius:0},
-  {label:'Plan C floor — projection',data:line(fut,PLANC_MULT),borderColor:'#a371f799',borderWidth:1.6,pointRadius:0,borderDash:[4,3]},
   {label:'Upper bound — projection',data:line(fut,2.4),borderColor:UB+'99',borderDash:[6,5],borderWidth:1.6,pointRadius:0}];
  const sma=[];let acc=0;for(let i=0;i<hist.length;i++){acc+=hist[i][1];if(i>=200)acc-=hist[i-200][1];if(i>=199&&hist[i][0]>=start)sma.push({x:hist[i][0],y:acc/200})}
  LIVE.sma=sma.length?sma[sma.length-1]:null;renderSma();
  ds.splice(1,0,{label:'200-day SMA',data:sma,borderColor:'#2aa198',borderWidth:1.4,pointRadius:0});
- // QQQ on chart 1 only. adjClose is dividend-adjusted (total return); scaled so the Jan 2, 2020 point equals that day's BTC close. No points after the latest close.
- if(qqqFile&&Array.isArray(qqqFile.rows)){const rows=qqqFile.rows.filter(r=>r&&r[0]>=start&&r[1]>0&&r[0]<=now),anchor=rows[0];
-  let btcA=null;if(anchor)for(const [x,y] of hist){if(!(y>0))continue;const dt=Math.abs(x-anchor[0]);if(dt<=DAY&&(!btcA||dt<btcA.dt))btcA={dt,x,y}}
-  if(anchor&&btcA){const scale=btcA.y/anchor[1],pts=rows.map(r=>({x:r[0],y:r[1]*scale,qqq:r[2]}));pts[0].x=btcA.x;pts[0].y=btcA.y;
-   ds.push({label:'QQQ (scaled to BTC, Jan 2, 2020)',qqq:1,data:pts,borderColor:'#8be9fd',borderWidth:1.7,pointRadius:0});
-   const lg=document.querySelector('[data-chart1-qqq]');
-   if(lg)lg.title=`QQQ dividend-adjusted close (Nasdaq), scaled to BTC. Anchor ${new Date(btcA.x).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}: BTC ${usd(btcA.y,2)}, QQQ close ${usd(anchor[2],2)} (adjusted ${usd(anchor[1],2)}).`;
-  }}
+ function addScaled(list, file, o){
+  if(!file||!Array.isArray(file.rows)) return;
+  const si=o.si, ri=o.ri, rows=file.rows.filter(r=>r&&r[0]>=o.lo&&r[0]<=o.hi&&r[si]>0), anchor=rows[0];
+  if(!anchor) return;
+  let btcA=null;
+  for(const [x,y] of hist){if(!(y>0))continue;const dt=Math.abs(x-anchor[0]);if(dt<=DAY&&(!btcA||dt<btcA.dt))btcA={dt,x,y}}
+  if(!btcA) return;
+  const scale=btcA.y/anchor[si], pts=rows.map(r=>{const p={x:r[0],y:r[si]*scale}; p[o.key]=r[ri]; return p});
+  pts[0].x=btcA.x; pts[0].y=btcA.y;
+  const row={label:o.label, data:pts, borderColor:o.color, borderWidth:1.7, pointRadius:0};
+  row[o.key]=1; list.push(row);
+  const lg=document.querySelector(o.sel); if(!lg) return;
+  const when=new Date(btcA.x).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+  const end=new Date(pts[pts.length-1].x).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+  const nm=lg.querySelector('[data-nm]'); if(nm&&o.legend) nm.textContent=o.legend.replace(/\)$/, ', '+when+')');
+  const adj=o.adj?` (adjusted ${usd(anchor[si],2)})`:'';
+  lg.title=`${o.blurb} Anchor ${when}: BTC ${usd(btcA.y,2)}, ${o.what} ${usd(anchor[ri],2)}${adj}.`+(o.ends?` Line ends ${end}.`:'');
+ }
+ function seriesLabel(c){
+  if(c.dataset.qqq&&c.raw&&c.raw.qqq>0) return `QQQ (scaled to BTC): ${usd(c.parsed.y,0)} · close ${usd(c.raw.qqq,2)}`;
+  if(c.dataset.spx&&c.raw&&c.raw.spx>0) return `S&P 500 (scaled to BTC): ${usd(c.parsed.y,0)} · close ${usd(c.raw.spx,2)}`;
+  return `${c.dataset.label.split(':')[0]}: ${usd(c.parsed.y,c.parsed.y<10?2:0)}`;
+ }
+ function qqqOpt(lo,hi,sel,label,ends){return {lo,hi,si:1,ri:2,key:'qqq',color:'#8be9fd',sel,label,legend:null,
+  blurb:'QQQ dividend-adjusted close (Nasdaq), scaled to BTC.', what:'QQQ close', adj:1, ends}}
+ function spxOpt(lo,hi,sel){return {lo,hi,si:1,ri:1,key:'spx',color:'#c3e88d',sel,label:'S&P 500 (scaled to BTC)',
+  legend:'S&P 500 (scaled to BTC)', blurb:'S&P 500 index (^GSPC) daily close, scaled to BTC.', what:'S&P close', adj:0, ends:1}}
+ addScaled(ds, spxFile, spxOpt(start, now, '[data-chart1-spx]'));
+ addScaled(ds, qqqFile, qqqOpt(start, now, '[data-chart1-qqq]', 'QQQ (scaled to BTC, Jan 2, 2020)', 0));
  const F100=GEN+DAY*Math.pow(1e5/(0.42*1.0117e-17),1/5.82);
  const F100lbl='Floor hits $100k · '+new Date(F100).toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'});
  // ---- Four-year cycle shading (months after each halving) ----
@@ -185,7 +205,7 @@ async function initChart(){
    interaction:{mode:'nearest',axis:'x',intersect:false},
    plugins:{legend:{display:false},
     tooltip:{enabled:false,external:hoverOut,callbacks:{title:i=>new Date(i[0].parsed.x).toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}),
-     label:c=>c.dataset.qqq&&c.raw&&c.raw.qqq>0?`QQQ (scaled to BTC): ${usd(c.parsed.y,0)} · close ${usd(c.raw.qqq,2)}`:`${c.dataset.label.split(':')[0]}: ${usd(c.parsed.y,c.parsed.y<10?2:0)}`}}},
+     label:seriesLabel}}},
    scales:{x:{type:'time',min:start,max:end,time:{unit:'year'}},
     y:{type:'logarithmic',min:1000,
      ticks:{callback:v=>{const l=Math.log10(v);return Math.abs(l-Math.round(l))<1e-9?compactUsd(v):''}}}}}});
@@ -203,11 +223,9 @@ async function initChart(){
    {label:'200-day SMA',data:sma.filter(p=>p.x>=s2-DAY),borderColor:'#2aa198',borderWidth:1.4,pointRadius:0},
    {label:'Power-law fair value: 1.0117e-17 × d^5.82',data:line(pastD,1),borderColor:FV,borderWidth:1.8,pointRadius:0},
    {label:'Power-law floor: fair value × 0.42',data:line(pastD,0.42),borderColor:FL,borderWidth:1.8,pointRadius:0},
-   {label:'Plan C floor (approx. 1st percentile)',data:line(pastD,PLANC_MULT),borderColor:'#a371f7',borderWidth:1.8,pointRadius:0,borderDash:[4,3]},
    {label:'Upper bound (2.4x fair value)',data:line(pastD,2.4),borderColor:UB,borderWidth:1.8,pointRadius:0},
    {label:'Fair value — projection',data:line(futD,1),borderColor:FV+'99',borderDash:[6,5],borderWidth:1.6,pointRadius:0},
    {label:'Floor — projection',data:line(futD,0.42),borderColor:FL+'99',borderDash:[6,5],borderWidth:1.6,pointRadius:0},
-   {label:'Plan C floor — projection',data:line(futD,PLANC_MULT),borderColor:'#a371f799',borderWidth:1.6,pointRadius:0,borderDash:[4,3]},
    {label:'Upper bound — projection',data:line(futD,2.4),borderColor:UB+'99',borderDash:[6,5],borderWidth:1.6,pointRadius:0}];
   if(g){const [pa,pb]=g,ya=plv(pa,0.42),yb=(cfg.endFrac!=null?plv(pb,0.42)**(1-cfg.endFrac)*plv(pb,1)**cfg.endFrac:plv(pb,1)),la=Math.log(ya),lb=Math.log(yb);
    const pts=days.filter(t=>t>pa&&t<pb).map(t=>({x:t,y:Math.exp(la+(lb-la)*(t-pa)/(pb-pa))}));pts.unshift({x:pa,y:ya});pts.push({x:pb,y:yb});
@@ -227,30 +245,20 @@ async function initChart(){
     hline={id:'athline',afterDatasetsDraw(c){const y=c.scales.y.getPixelForValue(ath.y),a=c.chartArea;if(y<a.top||y>a.bottom)return;
      const g=c.ctx;g.save();g.strokeStyle=ATHC;g.lineWidth=1.2;g.setLineDash([6,4]);g.beginPath();g.moveTo(a.left,y);g.lineTo(a.right,y);g.stroke();g.restore()}}}
    else{hline={id:'athline'};if(al)al.textContent='All-time high (data unavailable)'}}
+  addScaled(ds2, spxFile, spxOpt(s2, Math.min(e2, now), '[data-'+(cfg.canvas==='chart3'?'chart3-spx':'chart2-spx')+']'));
+  if(cfg.canvas==='chart3') addScaled(ds2, qqqFile, qqqOpt(s2, e2, '[data-chart3-qqq]', 'QQQ (scaled to BTC, Oct 3, 2022)', 1));
   return new Chart(cv2,{type:'line',data:{datasets:ds2},plugins:[cycles,vmark,hline,halvmark],
    options:{responsive:true,maintainAspectRatio:false,animation:false,parsing:false,normalized:true,
     interaction:{mode:'nearest',axis:'x',intersect:false},
     plugins:{legend:{display:false},
      tooltip:{enabled:false,external:mkHover(document.getElementById(cfg.hb)),callbacks:{title:i=>new Date(i[0].parsed.x).toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}),
-      label:c=>`${c.dataset.label.split(':')[0]}: ${usd(c.parsed.y,c.parsed.y<10?2:0)}`}}},
+      label:seriesLabel}}},
     scales:{x:{type:'time',min:s2,max:e2,time:{unit:'month',displayFormats:{month:'MMM yyyy'}},ticks:{maxRotation:0,autoSkip:true,autoSkipPadding:14}},
      y:{type:'logarithmic',min:Y2MIN,max:Y2MAX,
       ticks:{callback:v=>{const e=Math.floor(Math.log10(v)+1e-9),m=v/10**e;return nice.some(n=>Math.abs(m-n)<1e-6)?compactUsd(v):''}}}}}});
  }catch(e){console.warn(cfg.canvas,e);return null}};
  chart2=mkPathChart({canvas:'chart2',hb:'hoverbar2',lgd:'pathlgd',endFrac:2/3,pathName:'Projection',s:Date.UTC(2026,9,1),e:Date.UTC(2029,10,1),ymin:40000,ymax:1e6,gy:2026,gm:9});
  chart3=mkPathChart({canvas:'chart3',hb:'hoverbar3',lgd:'pathlgd3',pathName:'Projection',athYear:2025,athLgd:'athlgd3',s:Date.UTC(2022,9,1),e:Date.UTC(2025,10,1),ymin:10000,ymax:5e5,gy:2022,gm:10});
- // QQQ on chart 3 only: same dividend-adjusted series as chart 1, rescaled so it meets BTC on the first QQQ session in this window, and cut off at the chart's end.
- if(chart3&&qqqFile&&Array.isArray(qqqFile.rows)){const s3=Date.UTC(2022,9,1),e3=Date.UTC(2025,10,1);
-  const rows=qqqFile.rows.filter(r=>r&&r[0]>=s3&&r[0]<=e3&&r[1]>0),anchor=rows[0];
-  let btcA=null;if(anchor)for(const [x,y] of hist){if(!(y>0))continue;const dt=Math.abs(x-anchor[0]);if(dt<=DAY&&(!btcA||dt<btcA.dt))btcA={dt,x,y}}
-  if(anchor&&btcA){const scale=btcA.y/anchor[1],pts=rows.map(r=>({x:r[0],y:r[1]*scale,qqq:r[2]}));pts[0].x=btcA.x;pts[0].y=btcA.y;
-   chart3.data.datasets.push({label:'QQQ (scaled to BTC, Oct 3, 2022)',qqq:1,data:pts,borderColor:'#8be9fd',borderWidth:1.7,pointRadius:0});
-   const prev=chart3.options.plugins.tooltip.callbacks.label;
-   chart3.options.plugins.tooltip.callbacks.label=c=>c.dataset.qqq&&c.raw&&c.raw.qqq>0?`QQQ (scaled to BTC): ${usd(c.parsed.y,0)} · close ${usd(c.raw.qqq,2)}`:prev(c);
-   chart3.update('none');
-   const lg=document.querySelector('[data-chart3-qqq]');
-   if(lg)lg.title=`QQQ dividend-adjusted close (Nasdaq), scaled to BTC. Anchor ${new Date(btcA.x).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}: BTC ${usd(btcA.y,2)}, QQQ close ${usd(anchor[2],2)} (adjusted ${usd(anchor[1],2)}). Line ends ${new Date(pts[pts.length-1].x).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}.`;
-  }}
  renderProj();
 }
 /* 200-day SMA card: shows the last point of the chart's 200-day SMA line (LIVE.sma), compared with the live price */
@@ -275,8 +283,118 @@ function pushLive(p){const t=Date.now();for(const c of [chart,chart2]){if(!c)con
  if(d.length&&t-d[d.length-1].x<DAY/2&&d[d.length-1].live)d[d.length-1]={x:t,y:p,live:1};else d.push({x:t,y:p,live:1});c.update('none')}catch(e){console.warn('pushLive',e)}}}
 initChart();
 
+/* Quote freshness. CNBC (CORS *) refreshes STRC, SATA, and IBIT every 60 s. The option
+   chain still comes from quotes.json. A print is stale when it predates the latest
+   regular session, or, during that session, when it is older than 20 minutes
+   (45 for the 15-minute-delayed option chain). */
+const escH=s=>String(s==null?'':s).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]));
+function etNow(){
+ const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+ const g={}; for(const x of parts) if(x.type!=='literal') g[x.type]=x.value;
+ const wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g.weekday];
+ return {wd, mins:+g.hour*60 + +g.minute, y:+g.year, m:+g.month, d:+g.day};
+}
+function etWallToUtc(y,m,d,h,min){
+ const wall=Date.UTC(y,m-1,d,h,min);
+ for(const off of [4,5]){
+  const guess=wall+off*3600000;
+  const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(guess));
+  const g={}; for(const x of parts) if(x.type!=='literal') g[x.type]=x.value;
+  if(+g.year===y && +g.month===m && +g.day===d && +g.hour===h && +g.minute===min) return guess;
+ }
+ return wall+5*3600000;
+}
+function lastSessionOpenMs(){
+ const e=etNow(); let back=0;
+ const afterOpen=e.wd>=1&&e.wd<=5&&e.mins>=9*60+30;
+ if(!afterOpen){if(e.wd===0) back=2; else if(e.wd===6) back=1; else if(e.wd===1) back=3; else back=1}
+ const anchor=new Date(Date.UTC(e.y, e.m-1, e.d));
+ anchor.setUTCDate(anchor.getUTCDate()-back);
+ return etWallToUtc(anchor.getUTCFullYear(), anchor.getUTCMonth()+1, anchor.getUTCDate(), 9, 30);
+}
+function quoteIsStale(ts, extraMin){
+ if(!isFinite(ts)) return true;
+ if(ts<lastSessionOpenMs()) return true;
+ const e=etNow();
+ const inRth=e.wd>=1&&e.wd<=5&&e.mins>=9*60+30&&e.mins<16*60+5;
+ return inRth && Date.now()-ts>(20+(extraMin||0))*60*1000;
+}
+function parseStamp(s, asUtc){
+ if(s==null||s==='') return NaN;
+ let t=String(s).trim();
+ if(asUtc){
+  if(/^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}/.test(t) && !/[zZ]|[+-]\d{2}:?\d{2}$/.test(t)) t=t.replace(' ','T')+'Z';
+  const p=Date.parse(t); return isFinite(p)?p:NaN;
+ }
+ const norm=t.replace(/([+-]\d{2})(\d{2})$/,'$1:$2');
+ if(/[zZ]|[+-]\d{2}:\d{2}$/.test(norm)){const p=Date.parse(norm); if(isFinite(p)) return p}
+ const m=t.match(/^([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})\s+(\d{1,2}):(\d{2})\s*(AM|PM)/i);
+ if(!m) return NaN;
+ const mon={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+ let h=+m[4]%12; if(/^pm$/i.test(m[6])) h+=12;
+ return etWallToUtc(+m[3], mon[m[1].slice(0,3).toLowerCase()]+1, +m[2], h, +m[5]);
+}
+const fmtEt=ts=>new Date(ts).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET';
+function quoteMs(d, fetched){
+ if(!d) return NaN;
+ if(isFinite(d.asOfMs)) return d.asOfMs;
+ const a=parseStamp(d.asOf);
+ if(isFinite(a)) return a;
+ return parseStamp(fetched, true);
+}
+const numQ=s=>{if(s==null||s==='')return null; const n=parseFloat(String(s).replace(/[$,%+]/g,'')); return isFinite(n)?n:null};
+async function cnbcMap(symbols){
+ const d=await j('https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols='+symbols.map(encodeURIComponent).join('|')+'&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&t='+Date.now());
+ let rows=((d.FormattedQuoteResult||{}).FormattedQuote)||[]; if(!Array.isArray(rows)) rows=[rows];
+ const out={};
+ for(const r of rows){
+  const sym=String((r&&r.symbol)||'').toUpperCase(), price=numQ(r&&r.last);
+  if(!sym||!(price>0)) continue;
+  let change=numQ(r.change), changePct=numQ(r.change_pct);
+  if(String(r.changetype||'').toUpperCase()==='DOWN'){if(change>0) change=-change; if(changePct>0) changePct=-changePct}
+  const status={REG_MKT:'Open',POST_MKT:'After Hours',PRE_MKT:'Pre-Market',CLOSE:'Closed'}[r.curmktstatus]||r.curmktstatus||'';
+  const asOfMs=parseStamp(r.last_time);
+  out[sym]={symbol:sym, name:r.name||sym, exchange:r.exchange, price, change, changePct,
+   asOf:isFinite(asOfMs)?fmtEt(asOfMs):(r.last_timedate||''), asOfMs, status, source:'CNBC'};
+ }
+ return out;
+}
+let lastQuotes=null;
+function paintQuoteTimes(q){
+ const pref=$('pref-upd');
+ if(pref){
+  const rows=['STRC','SATA'].map(s=>q&&q.quotes&&q.quotes[s]).filter(d=>d&&d.price>0);
+  if(!rows.length){pref.textContent='Quotes unavailable'; pref.className='pupd quote-stale'}
+  else{
+   const times=rows.map(d=>quoteMs(d, q.fetchedUtc));
+   const finite=times.filter(isFinite);
+   const oldest=finite.length?Math.min(...finite):NaN;
+   const src=[...new Set(rows.map(d=>d.source).filter(Boolean))].join(' / ');
+   const stale=times.some(t=>quoteIsStale(t,0));
+   pref.textContent='Updated '+(isFinite(oldest)?fmtEt(oldest):'—')+(src?' · '+src:'')+(stale?' · stale':'');
+   pref.className='pupd'+(stale?' quote-stale':'');
+  }
+ }
+ const opt=$('opt-upd'), o=q&&q.quotes&&q.quotes['IBIT_C50_2028-06'];
+ if(opt){
+  if(!o){opt.textContent='Option quote unavailable'; opt.className='pupd quote-stale'}
+  else{
+   const ts=parseStamp(o.asOfUtc, true);
+   const stale=quoteIsStale(ts, 25);
+   opt.textContent='Chain '+(isFinite(ts)?fmtEt(ts):'time unavailable')+(o.delayed?' · '+o.delayed:'')+(stale?' · stale':'');
+   opt.className='pupd'+(stale?' quote-stale':'');
+  }
+ }
+}
 async function updateQuotes(){
  let q=null;try{q=await j('quotes.json?t='+Date.now())}catch(e){console.warn('quotes',e)}
+ let live=null;try{live=await cnbcMap(['STRC','SATA','IBIT'])}catch(e){console.warn('cnbc',e)}
+ if(!q) q={quotes:{}}; if(!q.quotes) q.quotes={};
+ if(live) for(const s of ['STRC','SATA','IBIT']) if(live[s]){
+  const prev=q.quotes[s]||{};
+  q.quotes[s]=Object.assign({}, prev, live[s], {name:prev.name||live[s].name});
+ }
+ lastQuotes=q;
  for(const sym of ['STRC','SATA']){
   const el=$('q-'+sym),f=k=>el.querySelector(`[data-f="${k}"]`),d=q&&q.quotes&&q.quotes[sym];
   if(!d||!(d.price>0)){f('p').textContent='—';f('c').className='qc';f('c').textContent='quote unavailable';continue}
@@ -307,9 +425,13 @@ async function updateQuotes(){
    let h=`IBIT ${usd(up0.price,2)}`;
    if(up0.change!=null&&up0.changePct!=null){const up=up0.change>=0;h+=` <small class="${up?'up':'dn'}">${up?'▲ +':'▼ −'}${usd(Math.abs(up0.change),2)} (${up?'+':'−'}${Math.abs(up0.changePct).toFixed(2)}%)</small>`}
    f('ul').innerHTML=h;
-   f('uls').textContent=`${Math.abs(d).toFixed(1)}% ${d<0?'below':'above'} $50 strike`+(up0.asOf?` · as of ${up0.asOf}`:'')+(up0.status?` · ${up0.status}`:'');}
+   const ts=quoteMs(up0, q.fetchedUtc), stale=quoteIsStale(ts, 0);
+   const asOf=up0.asOf||(isFinite(ts)?fmtEt(ts):'');
+   f('uls').innerHTML=`${Math.abs(d).toFixed(1)}% ${d<0?'below':'above'} $50 strike`+(asOf?` · as of <span class="${stale?'quote-stale':''}">${escH(asOf)}</span>`:'')+(up0.status?` · ${escH(up0.status)}`:'');}
  }
- $('qupd').textContent=q&&q.fetchedUtc?'stock quotes fetched '+new Date(q.fetchedUtc).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}):'stock quotes unavailable';
+ paintQuoteTimes(q);
+ const fileTs=q&&parseStamp(q.fetchedUtc, true);
+ $('qupd').textContent=(q&&q.fetchedUtc?'quotes.json '+fmtEt(fileTs):'quotes.json unavailable')+(live?' · STRC, SATA, IBIT live from CNBC':' · CNBC unavailable');
 }
 /* Bitcoin node card: data/node.json from the Pi. Synced when ibd is false and progress is about 1; stale after 45 min. */
 const NODE_STALE_MS=45*60*1000;
@@ -409,6 +531,7 @@ async function updateBitaxe(){
 }
 const bxLink=$('bitaxe-sum'); if(bxLink) bxLink.addEventListener('click',e=>e.stopPropagation());
 update();updateQuotes();updateNode();updateBitaxe();setInterval(()=>{update();updateQuotes();updateNode();updateBitaxe()},60000);
+setInterval(()=>{if(lastQuotes) paintQuoteTimes(lastQuotes)},30000);
 /* Power-law floor CAGR table (uses plv/GEN/DAY above; floor = plv(t,0.42)) */
 /* Fallback Dec 31 closes (USD, UTC daily candle close), Coinbase Exchange BTC-USD daily candles,
    api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400 (fetched 2026-10-30). Used only if history.json lacks a year. */
