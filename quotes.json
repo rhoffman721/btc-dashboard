@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-08T21:20:57Z",
+ "fetchedUtc": "2026-12-08T21:21:20Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -9,7 +9,7 @@
    "price": 89.81,
    "change": 0.25,
    "changePct": 0.28,
-   "asOf": "Dec 8, 2026 4:20 PM ET",
+   "asOf": "Dec 8, 2026 4:21 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -18,9 +18,9 @@
    "symbol": "SATA",
    "name": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
    "exchange": "NASDAQ-GM",
-   "price": 71.955,
-   "change": 0.48,
-   "changePct": 0.67,
+   "price": 72.49,
+   "change": 1.015,
+   "changePct": 1.42,
    "asOf": "Dec 8, 2026 4:21 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
@@ -30,9 +30,9 @@
    "symbol": "IBIT",
    "name": "iShares Bitcoin Trust ETF",
    "exchange": "NASDAQ-GM",
-   "price": 26.87,
-   "change": 0.005,
-   "changePct": 0.02,
+   "price": 26.88,
+   "change": 0.015,
+   "changePct": 0.06,
    "asOf": "Dec 8, 2026 4:21 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
