@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-08T22:31:11Z",
+ "fetchedUtc": "2026-12-08T22:31:33Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -18,9 +18,9 @@
    "symbol": "SATA",
    "name": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
    "exchange": "NASDAQ-GM",
-   "price": 72.7999,
-   "change": 1.3249,
-   "changePct": 1.85,
+   "price": 72.6,
+   "change": 1.125,
+   "changePct": 1.57,
    "asOf": "Dec 8, 2026 5:31 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
@@ -42,7 +42,7 @@
    "symbol": "IBIT280616C00050000",
    "name": "IBIT Jun 16 '28 $50 Call",
    "underlying": "IBIT",
-   "underlyingPrice": 26.81,
+   "underlyingPrice": 26.83,
    "strike": 50.0,
    "expiry": "2028-06-16",
    "type": "call",
@@ -55,7 +55,7 @@
    "volume": 72.0,
    "openInterest": 9320.0,
    "iv": 0.6098,
-   "asOfUtc": "2026-12-08 22:30:31",
+   "asOfUtc": "2026-12-08 22:31:23",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
