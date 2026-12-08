@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-08T23:12:56Z",
+ "fetchedUtc": "2026-12-08T23:13:16Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -9,7 +9,7 @@
    "price": 90.34,
    "change": 0.78,
    "changePct": 0.87,
-   "asOf": "Dec 8, 2026 6:12 PM ET",
+   "asOf": "Dec 8, 2026 6:13 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -55,7 +55,7 @@
    "volume": 72.0,
    "openInterest": 9320.0,
    "iv": 0.6098,
-   "asOfUtc": "2026-12-08 23:11:57",
+   "asOfUtc": "2026-12-08 23:12:57",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
