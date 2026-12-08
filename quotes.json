@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-08T22:55:39Z",
+ "fetchedUtc": "2026-12-08T22:55:55Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -30,10 +30,10 @@
    "symbol": "IBIT",
    "name": "iShares Bitcoin Trust ETF",
    "exchange": "NASDAQ-GM",
-   "price": 26.8513,
-   "change": -0.0137,
-   "changePct": -0.05,
-   "asOf": "Dec 8, 2026 5:55 PM ET",
+   "price": 26.8605,
+   "change": -0.0045,
+   "changePct": -0.02,
+   "asOf": "Dec 8, 2026 5:56 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
