@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-08T22:24:53Z",
+ "fetchedUtc": "2026-12-08T22:25:11Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -9,7 +9,7 @@
    "price": 90.172,
    "change": 0.612,
    "changePct": 0.68,
-   "asOf": "Dec 8, 2026 5:24 PM ET",
+   "asOf": "Dec 8, 2026 5:25 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -21,7 +21,7 @@
    "price": 72.49,
    "change": 1.015,
    "changePct": 1.42,
-   "asOf": "Dec 8, 2026 5:24 PM ET",
+   "asOf": "Dec 8, 2026 5:25 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -33,7 +33,7 @@
    "price": 26.8,
    "change": -0.065,
    "changePct": -0.24,
-   "asOf": "Dec 8, 2026 5:24 PM ET",
+   "asOf": "Dec 8, 2026 5:25 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
