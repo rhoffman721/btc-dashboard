@@ -8,21 +8,16 @@ on:
     paths:
       - .github/workflows/quotes.yml
       - scripts/refresh_session.sh
+      - scripts/fetch_quotes.py
   schedule:
-    # Watchdogs only. GitHub drops */5 on this repo (runs land about hourly, and
-    # sometimes many hours late). These off-peak ticks restart the loop if it died.
-    # 9:32 starts the session; the later ones cover a dead loop. Times are ET, so
-    # DST does not shift them.
-    - cron: '32 9 * * 1-5'
-      timezone: America/New_York
-    - cron: '37 10 * * 1-5'
-      timezone: America/New_York
-    - cron: '7 12 * * 1-5'
-      timezone: America/New_York
-    - cron: '17 14 * * 1-5'
-      timezone: America/New_York
-    - cron: '27 15 * * 1-5'
-      timezone: America/New_York
+    # Watchdogs only. The job chains itself with workflow_dispatch through the
+    # cash session (see scripts/refresh_session.sh). These restart a dead chain.
+    # UTC, not America/New_York: the timezone crons on this repo were landing
+    # 6–13 hours late, after the close, so the session loop never started
+    # (Dec 4, 7, and 8 2026). 14:35 UTC is 9:35am EST and 10:35am EDT.
+    - cron: '35 14 * * 1-5'
+    - cron: '5 16 * * 1-5'
+    - cron: '20 19 * * 1-5'
 permissions:
   contents: write
   actions: write

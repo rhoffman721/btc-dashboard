@@ -101,9 +101,19 @@ def option_quote():
         print(f"{OPT_KEY} (CBOE): {e}", file=sys.stderr)
         return option_quote_nasdaq()
 def option_quote_nasdaq():
-    """Exact IBIT Jun 16 2028 $50 call (OCC ...280616C00050000), not the 2027 $50 call."""
+    """Exact IBIT Jun 16 2028 $50 call. Nasdaq now lists IBIT as an ETF; assetclass=stocks 404s."""
+    last = None
+    for ac in ("etf", "stocks"):
+        try:
+            return option_quote_nasdaq_class(ac)
+        except Exception as e:
+            print(f"{OPT_KEY} (Nasdaq {ac}): {e}", file=sys.stderr)
+            last = e
+    raise last if last is not None else RuntimeError(f"{OPT_SYM} not in Nasdaq option chain")
+def option_quote_nasdaq_class(assetclass):
+    """Exact contract (OCC ...280616C00050000), not the 2027 $50 call."""
     req = urllib.request.Request(
-        "https://api.nasdaq.com/api/quote/IBIT/option-chain?assetclass=stocks&fromdate=2028-06-16&todate=2028-06-16&money=all",
+        f"https://api.nasdaq.com/api/quote/IBIT/option-chain?assetclass={assetclass}&fromdate=2028-06-16&todate=2028-06-16&money=all",
         headers=NASDAQ_HDRS)
     body = json.load(urllib.request.urlopen(req, timeout=30))
     data = body.get("data") if isinstance(body, dict) else None
@@ -132,8 +142,8 @@ for s in SYMS:
         out["quotes"][s] = stock_quote(s)
     except Exception as e:
         print(f"{s}: {e}", file=sys.stderr)
-try:  # IBIT: Nasdaq, then CNBC; option-chain underlying fills it if both fail
-    out["quotes"]["IBIT"] = stock_quote("IBIT", "stocks")
+try:  # IBIT is an ETF on Nasdaq now; stocks returns "Symbol not exists." CNBC if both classes fail.
+    out["quotes"]["IBIT"] = stock_quote("IBIT", "etf")
 except Exception as e:
     print(f"IBIT: {e}", file=sys.stderr)
 try:
