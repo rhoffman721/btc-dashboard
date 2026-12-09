@@ -1,15 +1,15 @@
 {
- "fetchedUtc": "2026-12-09T08:43:44Z",
+ "fetchedUtc": "2026-12-09T08:44:04Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
    "symbol": "STRC",
    "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
    "exchange": "NASDAQ-GS",
-   "price": 90.11,
-   "change": 0.36,
-   "changePct": 0.4,
-   "asOf": "Dec 9, 2026 3:37 AM ET",
+   "price": 90.0,
+   "change": 0.25,
+   "changePct": 0.28,
+   "asOf": "Dec 9, 2026 3:43 AM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
