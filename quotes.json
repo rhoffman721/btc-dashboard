@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-10T07:44:21Z",
+ "fetchedUtc": "2026-12-10T07:44:42Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -18,10 +18,10 @@
    "symbol": "SATA",
    "name": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
    "exchange": "NASDAQ-GM",
-   "price": 74.0,
-   "change": 0.3202,
-   "changePct": 0.43,
-   "asOf": "Dec 10, 2026 2:11 AM ET",
+   "price": 74.7888,
+   "change": 1.109,
+   "changePct": 1.51,
+   "asOf": "Dec 10, 2026 2:44 AM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
