@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-10T08:06:54Z",
+ "fetchedUtc": "2026-12-10T08:07:10Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -33,7 +33,7 @@
    "price": 27.4,
    "change": -0.97,
    "changePct": -3.42,
-   "asOf": "Dec 10, 2026 3:06 AM ET",
+   "asOf": "Dec 10, 2026 3:07 AM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
