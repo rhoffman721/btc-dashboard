@@ -1,14 +1,14 @@
 {
- "fetchedUtc": "2026-12-11T21:24:21Z",
+ "fetchedUtc": "2026-12-11T21:24:44Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
    "symbol": "STRC",
    "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
    "exchange": "NASDAQ-GS",
-   "price": 92.12,
-   "change": -0.05,
-   "changePct": -0.05,
+   "price": 92.15,
+   "change": -0.02,
+   "changePct": -0.02,
    "asOf": "Dec 11, 2026 4:24 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
@@ -42,7 +42,7 @@
    "symbol": "IBIT280616C00050000",
    "name": "IBIT Jun 16 '28 $50 Call",
    "underlying": "IBIT",
-   "underlyingPrice": 26.4,
+   "underlyingPrice": 26.42,
    "strike": 50.0,
    "expiry": "2028-06-16",
    "type": "call",
@@ -55,7 +55,7 @@
    "volume": 99.0,
    "openInterest": 9403.0,
    "iv": 0.5857,
-   "asOfUtc": "2026-12-11 21:23:39",
+   "asOfUtc": "2026-12-11 21:24:39",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
