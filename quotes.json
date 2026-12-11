@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-11T21:43:29Z",
+ "fetchedUtc": "2026-12-11T21:43:45Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -42,7 +42,7 @@
    "symbol": "IBIT280616C00050000",
    "name": "IBIT Jun 16 '28 $50 Call",
    "underlying": "IBIT",
-   "underlyingPrice": 26.39,
+   "underlyingPrice": 26.4189,
    "strike": 50.0,
    "expiry": "2028-06-16",
    "type": "call",
@@ -55,7 +55,7 @@
    "volume": 99.0,
    "openInterest": 9403.0,
    "iv": 0.5854,
-   "asOfUtc": "2026-12-11 21:42:40",
+   "asOfUtc": "2026-12-11 21:43:40",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
