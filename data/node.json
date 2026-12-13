@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-13T07:15:01Z",
-  "blocks": 979941,
-  "headers": 979941,
+  "updated": "2026-12-13T07:30:01Z",
+  "blocks": 979942,
+  "headers": 979942,
   "progress": 1,
   "ibd": false,
   "pruned": false,
-  "size_on_disk": 900440825754,
+  "size_on_disk": 900443194779,
   "version": "/Satoshi:32.1.0/",
   "connections": 28,
   "connections_in": 18,
   "connections_out": 10,
-  "mempool_tx": 71889,
-  "mempool_bytes": 30938653,
+  "mempool_tx": 72173,
+  "mempool_bytes": 31697532,
   "mempool_minfee": 0.00000100,
-  "uptime_s": 114555,
-  "disk_free_bytes": 917037060096,
-  "cpu_temp_c": 57.1
+  "uptime_s": 115455,
+  "disk_free_bytes": 917035859968,
+  "cpu_temp_c": 59.3
 }
