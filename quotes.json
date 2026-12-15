@@ -1,15 +1,15 @@
 {
- "fetchedUtc": "2026-12-15T23:33:45Z",
+ "fetchedUtc": "2026-12-15T23:34:11Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
    "symbol": "STRC",
    "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
    "exchange": "NASDAQ-GS",
-   "price": 92.2499,
-   "change": -0.0802,
-   "changePct": -0.09,
-   "asOf": "Dec 15, 2026 6:33 PM ET",
+   "price": 91.5,
+   "change": -0.8301,
+   "changePct": -0.9,
+   "asOf": "Dec 15, 2026 6:34 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -18,10 +18,10 @@
    "symbol": "SATA",
    "name": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
    "exchange": "NASDAQ-GM",
-   "price": 67.21,
-   "change": 0.17,
-   "changePct": 0.25,
-   "asOf": "Dec 15, 2026 6:33 PM ET",
+   "price": 68.3,
+   "change": 1.26,
+   "changePct": 1.88,
+   "asOf": "Dec 15, 2026 6:34 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
