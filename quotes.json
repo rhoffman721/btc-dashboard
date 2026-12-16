@@ -1,15 +1,15 @@
 {
- "fetchedUtc": "2026-12-16T08:23:54Z",
+ "fetchedUtc": "2026-12-16T08:24:19Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
    "symbol": "STRC",
    "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
    "exchange": "NASDAQ-GS",
-   "price": 92.5495,
-   "change": 0.1495,
-   "changePct": 0.16,
-   "asOf": "Dec 16, 2026 2:37 AM ET",
+   "price": 91.68,
+   "change": -0.72,
+   "changePct": -0.78,
+   "asOf": "Dec 16, 2026 2:32 AM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -18,10 +18,10 @@
    "symbol": "SATA",
    "name": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
    "exchange": "NASDAQ-GM",
-   "price": 66.9527,
-   "change": -0.0271,
-   "changePct": -0.04,
-   "asOf": "Dec 16, 2026 2:42 AM ET",
+   "price": 67.0,
+   "change": 0.0202,
+   "changePct": 0.03,
+   "asOf": "Dec 16, 2026 2:31 AM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -42,7 +42,7 @@
    "symbol": "IBIT280616C00050000",
    "name": "IBIT Jun 16 '28 $50 Call",
    "underlying": "IBIT",
-   "underlyingPrice": 25.13,
+   "underlyingPrice": 25.12,
    "strike": 50.0,
    "expiry": "2028-06-16",
    "type": "call",
@@ -55,7 +55,7 @@
    "volume": 363.0,
    "openInterest": 9443.0,
    "iv": 0.5918,
-   "asOfUtc": "2026-12-16 08:23:08",
+   "asOfUtc": "2026-12-16 08:24:08",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
