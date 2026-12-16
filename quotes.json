@@ -1,15 +1,15 @@
 {
- "fetchedUtc": "2026-12-16T22:22:52Z",
+ "fetchedUtc": "2026-12-16T22:23:10Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
    "symbol": "STRC",
    "name": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
    "exchange": "NASDAQ-GS",
-   "price": 90.1,
-   "change": 0.51,
-   "changePct": 0.57,
-   "asOf": "Dec 16, 2026 5:22 PM ET",
+   "price": 90.066,
+   "change": 0.476,
+   "changePct": 0.53,
+   "asOf": "Dec 16, 2026 5:23 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -21,7 +21,7 @@
    "price": 68.18,
    "change": -1.74,
    "changePct": -2.49,
-   "asOf": "Dec 16, 2026 5:22 PM ET",
+   "asOf": "Dec 16, 2026 5:23 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
@@ -30,10 +30,10 @@
    "symbol": "IBIT",
    "name": "iShares Bitcoin Trust ETF Shares",
    "exchange": "NASDAQ-GM",
-   "price": 24.8633,
-   "change": 0.1083,
-   "changePct": 0.44,
-   "asOf": "Dec 16, 2026 5:22 PM ET",
+   "price": 24.8772,
+   "change": 0.1222,
+   "changePct": 0.49,
+   "asOf": "Dec 16, 2026 5:23 PM ET",
    "realTime": true,
    "status": "Global Trading Session",
    "source": "Nasdaq"
