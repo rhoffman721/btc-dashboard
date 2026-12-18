@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-18T01:34:00Z",
+ "fetchedUtc": "2026-12-18T01:36:18Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -9,9 +9,9 @@
    "price": 94.45,
    "change": 4.93,
    "changePct": 5.51,
-   "asOf": "4:00 PM EST",
+   "asOf": "12/16/26 EST",
    "realTime": true,
-   "status": "After Hours",
+   "status": "Open",
    "source": "CNBC"
   },
   "SATA": {
@@ -21,9 +21,9 @@
    "price": 74.86,
    "change": 7.33,
    "changePct": 10.85,
-   "asOf": "4:00 PM EST",
+   "asOf": "12/16/26 EST",
    "realTime": true,
-   "status": "After Hours",
+   "status": "Open",
    "source": "CNBC"
   },
   "IBIT": {
