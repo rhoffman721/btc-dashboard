@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-18T01:36:18Z",
+ "fetchedUtc": "2026-12-18T01:38:38Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -33,7 +33,7 @@
    "price": 26.05,
    "change": 1.29,
    "changePct": 5.21,
-   "asOf": "12/16/26 EST",
+   "asOf": "12/17/26 EST",
    "realTime": true,
    "status": "Open",
    "source": "CNBC"
