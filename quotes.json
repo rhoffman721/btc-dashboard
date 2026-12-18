@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-18T01:56:37Z",
+ "fetchedUtc": "2026-12-18T01:58:49Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -23,7 +23,7 @@
    "changePct": 10.78,
    "asOf": "12/17/26 EST",
    "realTime": true,
-   "status": "Open",
+   "status": "Pre-Market",
    "source": "CNBC"
   },
   "IBIT": {
@@ -35,7 +35,7 @@
    "changePct": 5.21,
    "asOf": "12/17/26 EST",
    "realTime": true,
-   "status": "Open",
+   "status": "Pre-Market",
    "source": "CNBC"
   },
   "IBIT_C50_2028-06": {
