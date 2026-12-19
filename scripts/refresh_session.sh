@@ -9,10 +9,16 @@
 # 9:30 ET if it has to, loops until 16:05, and dispatches itself to continue
 # before the 6-hour runner limit. The UTC crons are only watchdogs for a chain
 # that has died.
+#
+# Off-hours and weekends the next open is usually farther away than one runner
+# can wait. Handing off immediately in that case re-dispatched every couple of
+# minutes, published quotes.json on every loop, and flooded Pages deploys
+# (Dec 19 2026). When the open is beyond this runner, sleep out the remaining
+# budget first, skip the closed-market publish, then hand off.
 set -uo pipefail
 
-INTERVAL=420          # 7 minutes between refreshes; fetch and push add about a minute
-MAX_RUN=$((330 * 60)) # 5.5 hours, then hand off
+INTERVAL="${INTERVAL:-420}"          # 7 minutes between refreshes; fetch and push add about a minute
+MAX_RUN="${MAX_RUN:-$((330 * 60))}" # 5.5 hours, then hand off
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
@@ -110,10 +116,8 @@ git config user.name "quotes-bot"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
 start=$SECONDS
-need_outside_publish=1
 for _guard in 1 2 3 4 5 6 7 8; do
   if in_session; then
-    need_outside_publish=1
     run_session
     if in_session; then
       echo "still in session after the runner budget; handing off"
@@ -122,15 +126,15 @@ for _guard in 1 2 3 4 5 6 7 8; do
     fi
     echo "cash session over after this runner"
   fi
-  if [ "$need_outside_publish" -eq 1 ]; then
-    echo "outside the cash session ($(TZ=America/New_York date)); one refresh, then wait for the next open"
-    publish || true
-    need_outside_publish=0
-  fi
   wait_s=$(seconds_until_open)
   rem=$((MAX_RUN - (SECONDS - start)))
-  echo "next open in ${wait_s}s, runner budget left ${rem}s"
-  if [ "$rem" -lt 60 ]; then
+  echo "outside the cash session ($(TZ=America/New_York date)); next open in ${wait_s}s, runner budget left ${rem}s"
+  if [ "$rem" -le 0 ]; then
+    echo "runner budget spent; handing off"
+    handoff || exit 1
+    exit 0
+  fi
+  if [ "$rem" -lt 60 ] && [ "$wait_s" -lt "$rem" ]; then
     echo "runner budget nearly spent; handing off"
     handoff || exit 1
     exit 0
@@ -140,7 +144,12 @@ for _guard in 1 2 3 4 5 6 7 8; do
     continue
   fi
   if [ "$wait_s" -ge $((rem - 30)) ]; then
-    echo "next open is beyond this runner; handing off"
+    sleep_s=$((rem - 30))
+    if [ "$sleep_s" -gt 0 ]; then
+      echo "next open is beyond this runner; sleeping ${sleep_s}s before handing off"
+      sleep "$sleep_s"
+    fi
+    echo "runner budget spent while waiting for the next open; handing off"
     handoff || exit 1
     exit 0
   fi
