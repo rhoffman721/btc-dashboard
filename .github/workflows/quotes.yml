@@ -11,7 +11,8 @@ on:
       - scripts/fetch_quotes.py
   schedule:
     # Watchdogs only. The job chains itself with workflow_dispatch through the
-    # cash session (see scripts/refresh_session.sh). These restart a dead chain.
+    # cash session and sleeps out each runner while waiting for the next open
+    # (see scripts/refresh_session.sh). These restart a dead chain.
     # UTC, not America/New_York: the timezone crons on this repo were landing
     # 6–13 hours late, after the close, so the session loop never started
     # (Dec 4, 7, and 8 2026). 14:35 UTC is 9:35am EST and 10:35am EDT.
