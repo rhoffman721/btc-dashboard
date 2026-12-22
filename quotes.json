@@ -1,15 +1,15 @@
 {
- "fetchedUtc": "2026-12-22T14:30:02Z",
+ "fetchedUtc": "2026-12-22T14:39:19Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
    "symbol": "STRC",
    "name": "Strategy Inc",
    "exchange": "NASDAQ",
-   "price": 97.0,
-   "change": 0.35,
-   "changePct": 0.36,
-   "asOf": "9:30 AM EST",
+   "price": 96.95,
+   "change": 0.3,
+   "changePct": 0.31,
+   "asOf": "9:39 AM EST",
    "realTime": true,
    "status": "Open",
    "source": "CNBC"
@@ -18,10 +18,10 @@
    "symbol": "SATA",
    "name": "Strive Inc",
    "exchange": "NASDAQ",
-   "price": 76.91,
-   "change": 0.13,
-   "changePct": 0.17,
-   "asOf": "9:30 AM EST",
+   "price": 77.57,
+   "change": 0.79,
+   "changePct": 1.03,
+   "asOf": "9:38 AM EST",
    "realTime": true,
    "status": "Open",
    "source": "CNBC"
@@ -30,10 +30,10 @@
    "symbol": "IBIT",
    "name": "iShares Bitcoin Trust ETF",
    "exchange": "NASDAQ",
-   "price": 25.68,
-   "change": 0.41,
-   "changePct": 1.6,
-   "asOf": "9:31 AM EST",
+   "price": 25.66,
+   "change": 0.39,
+   "changePct": 1.53,
+   "asOf": "9:41 AM EST",
    "realTime": true,
    "status": "Open",
    "source": "CNBC"
@@ -42,7 +42,7 @@
    "symbol": "IBIT280616C00050000",
    "name": "IBIT Jun 16 '28 $50 Call",
    "underlying": "IBIT",
-   "underlyingPrice": 25.68,
+   "underlyingPrice": 25.62,
    "strike": 50.0,
    "expiry": "2028-06-16",
    "type": "call",
@@ -55,7 +55,7 @@
    "volume": 216.0,
    "openInterest": 9414.0,
    "iv": 0.5898,
-   "asOfUtc": "2026-12-22 14:31:26",
+   "asOfUtc": "2026-12-22 14:40:26",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
