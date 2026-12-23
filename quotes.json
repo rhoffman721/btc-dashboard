@@ -1,15 +1,15 @@
 {
- "fetchedUtc": "2026-12-23T18:07:22Z",
+ "fetchedUtc": "2026-12-23T18:16:38Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
    "symbol": "STRC",
    "name": "Strategy Inc",
    "exchange": "NASDAQ",
-   "price": 98.17,
-   "change": -0.15,
-   "changePct": -0.15,
-   "asOf": "1:06 PM EST",
+   "price": 98.19,
+   "change": -0.13,
+   "changePct": -0.13,
+   "asOf": "1:16 PM EST",
    "realTime": true,
    "status": "Open",
    "source": "CNBC"
@@ -18,10 +18,10 @@
    "symbol": "SATA",
    "name": "Strive Inc",
    "exchange": "NASDAQ",
-   "price": 79.6,
-   "change": 0.62,
-   "changePct": 0.79,
-   "asOf": "1:06 PM EST",
+   "price": 79.67,
+   "change": 0.69,
+   "changePct": 0.87,
+   "asOf": "1:17 PM EST",
    "realTime": true,
    "status": "Open",
    "source": "CNBC"
@@ -30,10 +30,10 @@
    "symbol": "IBIT",
    "name": "iShares Bitcoin Trust ETF",
    "exchange": "NASDAQ",
-   "price": 26.49,
-   "change": -0.1,
-   "changePct": -0.38,
-   "asOf": "1:09 PM EST",
+   "price": 26.52,
+   "change": -0.07,
+   "changePct": -0.28,
+   "asOf": "1:18 PM EST",
    "realTime": true,
    "status": "Open",
    "source": "CNBC"
@@ -54,8 +54,8 @@
    "changePct": -1.40845,
    "volume": 7.0,
    "openInterest": 9411.0,
-   "iv": 0.5743,
-   "asOfUtc": "2026-12-23 18:08:31",
+   "iv": 0.5748,
+   "asOfUtc": "2026-12-23 18:17:31",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
