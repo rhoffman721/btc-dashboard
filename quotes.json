@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-24T18:17:09Z",
+ "fetchedUtc": "2026-12-24T18:26:12Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -48,14 +48,14 @@
    "type": "call",
    "last": 3.35,
    "lastTradeTime": "2026-12-24T12:22:35",
-   "bid": 3.15,
+   "bid": 3.05,
    "ask": 3.55,
    "change": 0.405,
    "changePct": 13.7521,
    "volume": 632.0,
    "openInterest": 9413.0,
-   "iv": 0.5743,
-   "asOfUtc": "2026-12-24 18:18:29",
+   "iv": 0.5737,
+   "asOfUtc": "2026-12-24 18:27:29",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
