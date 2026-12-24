@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-24T19:29:35Z",
+ "fetchedUtc": "2026-12-24T19:38:38Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -55,7 +55,7 @@
    "volume": 632.0,
    "openInterest": 9413.0,
    "iv": 0.5738,
-   "asOfUtc": "2026-12-24 19:30:31",
+   "asOfUtc": "2026-12-24 19:39:32",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
