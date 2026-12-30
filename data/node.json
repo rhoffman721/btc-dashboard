@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:00:01Z",
+  "updated": "2026-12-30T09:15:02Z",
   "blocks": 982283,
   "headers": 982283,
   "progress": 1,
@@ -10,10 +10,10 @@
   "connections": 24,
   "connections_in": 14,
   "connections_out": 10,
-  "mempool_tx": 110869,
-  "mempool_bytes": 39827287,
+  "mempool_tx": 113229,
+  "mempool_bytes": 41200971,
   "mempool_minfee": 0.00000100,
-  "uptime_s": 125217,
-  "disk_free_bytes": 911852613632,
-  "cpu_temp_c": 51.6
+  "uptime_s": 126118,
+  "disk_free_bytes": 911850409984,
+  "cpu_temp_c": 52.1
 }
