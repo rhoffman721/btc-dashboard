@@ -1,5 +1,5 @@
 {
- "fetchedUtc": "2026-12-31T20:59:49Z",
+ "fetchedUtc": "2027-01-01T14:30:01Z",
  "source": "Nasdaq",
  "quotes": {
   "STRC": {
@@ -9,9 +9,9 @@
    "price": 99.3,
    "change": 0.23,
    "changePct": 0.23,
-   "asOf": "4:00 PM EST",
+   "asOf": "12/31/26 EST",
    "realTime": true,
-   "status": "Open",
+   "status": "After Hours",
    "source": "CNBC"
   },
   "SATA": {
@@ -21,9 +21,9 @@
    "price": 83.53,
    "change": 0.46,
    "changePct": 0.55,
-   "asOf": "4:00 PM EST",
+   "asOf": "12/31/26 EST",
    "realTime": true,
-   "status": "Open",
+   "status": "After Hours",
    "source": "CNBC"
   },
   "IBIT": {
@@ -33,7 +33,7 @@
    "price": 27.86,
    "change": 0.56,
    "changePct": 2.05,
-   "asOf": "4:00 PM EST",
+   "asOf": "12/31/26 EST",
    "realTime": true,
    "status": "After Hours",
    "source": "CNBC"
@@ -42,20 +42,20 @@
    "symbol": "IBIT280616C00050000",
    "name": "IBIT Jun 16 '28 $50 Call",
    "underlying": "IBIT",
-   "underlyingPrice": 27.805,
+   "underlyingPrice": 27.8009,
    "strike": 50.0,
    "expiry": "2028-06-16",
    "type": "call",
    "last": 2.96,
    "lastTradeTime": "2026-12-31T15:42:24",
-   "bid": 2.84,
-   "ask": 3.05,
+   "bid": 2.75,
+   "ask": 5.5,
    "change": 0.045,
    "changePct": 1.54374,
    "volume": 36.0,
    "openInterest": 9009.0,
-   "iv": 0.544,
-   "asOfUtc": "2026-12-31 21:01:35",
+   "iv": 0.5394,
+   "asOfUtc": "2027-01-01 01:04:43",
    "delayed": "15-min delayed (CBOE)",
    "source": "CBOE"
   }
