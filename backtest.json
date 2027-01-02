@@ -1,0 +1,3228 @@
+{
+  "generatedUtc": "2027-01-02T01:28:08Z",
+  "source": "FRED public series FEDFUNDS, WALCL, M2SL, WTREGEN, and RRPONTSYD. The scheduled workflow uses the FRED API when the FRED_API_KEY secret is set, and otherwise the keyless fredgraph.csv endpoint. This initial file was built from those same FRED observations.",
+  "btcSource": "history.json, blockchain.com daily USD closes",
+  "lagHandling": "Current FRED vintage, withheld until the documented publication date. FEDFUNDS month M is usable on the first US business day of month M+1. WALCL month-end is usable on the Thursday after that Wednesday print. M2SL month M is usable on the 16th of month M+1 before the February 2021 observation, and on the fourth Tuesday of month M+1 afterward. The signal date is the first date both inputs for that month were public. ALFRED first-print vintages are not reconstructed, so later revisions can differ from what was first published.",
+  "rule": "scripts/macro_signal.py evaluate(); dashboard badge uses the same function via macro.json",
+  "results": {
+    "WALCL": {
+      "liquidity": "WALCL",
+      "events": [
+        {
+          "month": "2015-01",
+          "knownOn": "2015-02-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.11,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-02",
+          "knownOn": "2015-03-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.11,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-03",
+          "knownOn": "2015-04-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.11,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-04",
+          "knownOn": "2015-05-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.12,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-05",
+          "knownOn": "2015-06-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.12,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-06",
+          "knownOn": "2015-07-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.13,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-07",
+          "knownOn": "2015-08-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.13,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-08",
+          "knownOn": "2015-09-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.14,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-09",
+          "knownOn": "2015-10-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.14,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-10",
+          "knownOn": "2015-11-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.12,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-11",
+          "knownOn": "2015-12-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.12,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-12",
+          "knownOn": "2016-01-04",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.24,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-01",
+          "knownOn": "2016-02-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.34,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-02",
+          "knownOn": "2016-03-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.38,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-03",
+          "knownOn": "2016-04-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.36,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-04",
+          "knownOn": "2016-05-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.37,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-05",
+          "knownOn": "2016-06-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.37,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-06",
+          "knownOn": "2016-07-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.38,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-07",
+          "knownOn": "2016-08-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.39,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-08",
+          "knownOn": "2016-09-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-09",
+          "knownOn": "2016-10-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-10",
+          "knownOn": "2016-11-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-11",
+          "knownOn": "2016-12-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.41,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-12",
+          "knownOn": "2017-01-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.54,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-01",
+          "knownOn": "2017-02-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.65,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-02",
+          "knownOn": "2017-03-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.66,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-03",
+          "knownOn": "2017-04-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.79,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-04",
+          "knownOn": "2017-05-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.9,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-05",
+          "knownOn": "2017-06-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.91,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-06",
+          "knownOn": "2017-07-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.04,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-07",
+          "knownOn": "2017-08-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.15,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-08",
+          "knownOn": "2017-09-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.16,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-09",
+          "knownOn": "2017-10-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.15,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-10",
+          "knownOn": "2017-11-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.15,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-11",
+          "knownOn": "2017-12-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.16,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-12",
+          "knownOn": "2018-01-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.3,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-01",
+          "knownOn": "2018-02-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.41,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-02",
+          "knownOn": "2018-03-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.42,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-03",
+          "knownOn": "2018-04-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.51,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-04",
+          "knownOn": "2018-05-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.69,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-05",
+          "knownOn": "2018-06-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.7,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-06",
+          "knownOn": "2018-07-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.82,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-07",
+          "knownOn": "2018-08-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.91,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-08",
+          "knownOn": "2018-09-04",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.91,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-09",
+          "knownOn": "2018-10-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.95,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-10",
+          "knownOn": "2018-11-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.19,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-11",
+          "knownOn": "2018-12-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.2,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-12",
+          "knownOn": "2019-01-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.27,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-01",
+          "knownOn": "2019-02-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-02",
+          "knownOn": "2019-03-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-03",
+          "knownOn": "2019-04-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.41,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-04",
+          "knownOn": "2019-05-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.42,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-05",
+          "knownOn": "2019-06-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.39,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-06",
+          "knownOn": "2019-07-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.38,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-07",
+          "knownOn": "2019-08-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-08",
+          "knownOn": "2019-09-03",
+          "state": "watch",
+          "prevState": "neutral",
+          "rate": 2.13,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2019-09",
+          "knownOn": "2019-10-01",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 2.04,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 1,
+          "reason": "Fed funds falling; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2019-10",
+          "knownOn": "2019-11-01",
+          "state": "buy-signal",
+          "prevState": "watch",
+          "rate": 1.83,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 2,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2019-11",
+          "knownOn": "2019-12-02",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 1.55,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 3,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2019-12",
+          "knownOn": "2020-01-02",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 1.55,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 4,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-01",
+          "knownOn": "2020-02-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.55,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2020-02",
+          "knownOn": "2020-03-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.58,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 1,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2020-03",
+          "knownOn": "2020-04-01",
+          "state": "watch",
+          "prevState": "neutral",
+          "rate": 0.65,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2020-04",
+          "knownOn": "2020-05-01",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 0.05,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 1,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2020-05",
+          "knownOn": "2020-06-01",
+          "state": "buy-signal",
+          "prevState": "watch",
+          "rate": 0.05,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 2,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-06",
+          "knownOn": "2020-07-01",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2020-07",
+          "knownOn": "2020-08-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2020-08",
+          "knownOn": "2020-09-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.1,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 1,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2020-09",
+          "knownOn": "2020-10-01",
+          "state": "buy-signal",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 2,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-10",
+          "knownOn": "2020-11-02",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 3,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-11",
+          "knownOn": "2020-12-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 4,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-12",
+          "knownOn": "2021-01-04",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 5,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-01",
+          "knownOn": "2021-02-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 6,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-02",
+          "knownOn": "2021-03-01",
+          "state": "buy-signal",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 7,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-03",
+          "knownOn": "2021-04-01",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 0.07,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 8,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-04",
+          "knownOn": "2021-05-03",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.07,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 9,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-05",
+          "knownOn": "2021-06-01",
+          "state": "buy-signal",
+          "prevState": "neutral",
+          "rate": 0.06,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 10,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-06",
+          "knownOn": "2021-07-01",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 11,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-07",
+          "knownOn": "2021-08-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.1,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 12,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-08",
+          "knownOn": "2021-09-01",
+          "state": "buy-signal",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 13,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-09",
+          "knownOn": "2021-10-01",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 14,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-10",
+          "knownOn": "2021-11-01",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 15,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-11",
+          "knownOn": "2021-12-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 16,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-12",
+          "knownOn": "2022-01-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 17,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-01",
+          "knownOn": "2022-02-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 18,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-02",
+          "knownOn": "2022-03-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 19,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-03",
+          "knownOn": "2022-04-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.2,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 20,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-04",
+          "knownOn": "2022-05-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 21,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-05",
+          "knownOn": "2022-06-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.77,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2022-06",
+          "knownOn": "2022-07-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.21,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2022-07",
+          "knownOn": "2022-08-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.68,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-08",
+          "knownOn": "2022-09-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-09",
+          "knownOn": "2022-10-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.56,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-10",
+          "knownOn": "2022-11-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 3.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-11",
+          "knownOn": "2022-12-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 3.78,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-12",
+          "knownOn": "2023-01-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.1,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-01",
+          "knownOn": "2023-02-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-02",
+          "knownOn": "2023-03-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.57,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-03",
+          "knownOn": "2023-04-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.65,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 1,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-04",
+          "knownOn": "2023-05-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.83,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-05",
+          "knownOn": "2023-06-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.06,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-06",
+          "knownOn": "2023-07-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-07",
+          "knownOn": "2023-08-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.12,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-08",
+          "knownOn": "2023-09-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-09",
+          "knownOn": "2023-10-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-10",
+          "knownOn": "2023-11-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-11",
+          "knownOn": "2023-12-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-12",
+          "knownOn": "2024-01-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-01",
+          "knownOn": "2024-02-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-02",
+          "knownOn": "2024-03-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-03",
+          "knownOn": "2024-04-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-04",
+          "knownOn": "2024-05-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-05",
+          "knownOn": "2024-06-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-06",
+          "knownOn": "2024-07-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-07",
+          "knownOn": "2024-08-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-08",
+          "knownOn": "2024-09-03",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-09",
+          "knownOn": "2024-10-01",
+          "state": "watch",
+          "prevState": "neutral",
+          "rate": 5.13,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2024-10",
+          "knownOn": "2024-11-01",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 4.83,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2024-11",
+          "knownOn": "2024-12-02",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 4.64,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2024-12",
+          "knownOn": "2025-01-02",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 4.48,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-01",
+          "knownOn": "2025-02-03",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-02",
+          "knownOn": "2025-03-03",
+          "state": "neutral",
+          "prevState": "watch",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-03",
+          "knownOn": "2025-04-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-04",
+          "knownOn": "2025-05-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-05",
+          "knownOn": "2025-06-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-06",
+          "knownOn": "2025-07-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-07",
+          "knownOn": "2025-08-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-08",
+          "knownOn": "2025-09-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-09",
+          "knownOn": "2025-10-01",
+          "state": "watch",
+          "prevState": "neutral",
+          "rate": 4.22,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-10",
+          "knownOn": "2025-11-03",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 4.09,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-11",
+          "knownOn": "2025-12-01",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 3.88,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-12",
+          "knownOn": "2026-01-02",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 3.72,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 1,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2026-01",
+          "knownOn": "2026-02-02",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 3.64,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2026-02",
+          "knownOn": "2026-03-02",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 3.64,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 1,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2026-03",
+          "knownOn": "2026-04-01",
+          "state": "buy-signal",
+          "prevState": "watch",
+          "rate": 3.64,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 2,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-04",
+          "knownOn": "2026-05-01",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.64,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 3,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-05",
+          "knownOn": "2026-06-01",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.63,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 4,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-06",
+          "knownOn": "2026-07-01",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.63,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 5,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-07",
+          "knownOn": "2026-08-03",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.63,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 6,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-08",
+          "knownOn": "2026-09-01",
+          "state": "watch",
+          "prevState": "buy-signal",
+          "rate": 3.63,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2026-09",
+          "knownOn": "2026-10-01",
+          "state": "neutral",
+          "prevState": "watch",
+          "rate": 3.75,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 1,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2026-10",
+          "knownOn": "2026-11-02",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 3.88,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 2,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-11",
+          "knownOn": "2026-12-01",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 3.88,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        }
+      ],
+      "episodes": [
+        {
+          "startMonth": "2019-08",
+          "startKnownOn": "2019-09-03",
+          "maxState": "buy-signal",
+          "endMonth": "2019-12",
+          "endKnownOn": "2020-01-02",
+          "reversed": true
+        },
+        {
+          "startMonth": "2020-03",
+          "startKnownOn": "2020-04-01",
+          "maxState": "buy-signal",
+          "endMonth": "2020-06",
+          "endKnownOn": "2020-07-01",
+          "reversed": true
+        },
+        {
+          "startMonth": "2020-09",
+          "startKnownOn": "2020-10-01",
+          "maxState": "buy-signal",
+          "endMonth": "2020-10",
+          "endKnownOn": "2020-11-02",
+          "reversed": true
+        },
+        {
+          "startMonth": "2021-02",
+          "startKnownOn": "2021-03-01",
+          "maxState": "buy-signal",
+          "endMonth": "2021-04",
+          "endKnownOn": "2021-05-03",
+          "reversed": true
+        },
+        {
+          "startMonth": "2021-05",
+          "startKnownOn": "2021-06-01",
+          "maxState": "buy-signal",
+          "endMonth": "2021-06",
+          "endKnownOn": "2021-07-01",
+          "reversed": true
+        },
+        {
+          "startMonth": "2021-08",
+          "startKnownOn": "2021-09-01",
+          "maxState": "buy-signal",
+          "endMonth": "2021-10",
+          "endKnownOn": "2021-11-01",
+          "reversed": true
+        },
+        {
+          "startMonth": "2024-09",
+          "startKnownOn": "2024-10-01",
+          "maxState": "watch",
+          "endMonth": "2025-02",
+          "endKnownOn": "2025-03-03",
+          "reversed": true
+        },
+        {
+          "startMonth": "2025-09",
+          "startKnownOn": "2025-10-01",
+          "maxState": "buy-signal",
+          "endMonth": "2026-09",
+          "endKnownOn": "2026-10-01",
+          "reversed": true
+        }
+      ],
+      "whipsawCount2015Present": 8,
+      "windows": [
+        {
+          "window": "2020 cycle",
+          "cutStart": "2020-03-01",
+          "windowEnd": "2020-12-31",
+          "bottomDefinition": "Lowest blockchain.com daily close in calendar 2020. In history.json that close is 2020-03-13.",
+          "bottom": {
+            "date": "2020-03-13",
+            "close": 4830.21,
+            "source": "history.json blockchain.com daily USD closes"
+          },
+          "firstWatch": {
+            "month": "2020-03",
+            "knownOn": "2020-04-01",
+            "state": "watch",
+            "prevState": "neutral",
+            "rate": 0.65,
+            "pivotMonth": "2020-03",
+            "expansionMonths": 0,
+            "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy has not expanded after the pivot"
+          },
+          "firstBuySignal": {
+            "month": "2020-05",
+            "knownOn": "2020-06-01",
+            "state": "buy-signal",
+            "prevState": "watch",
+            "rate": 0.05,
+            "pivotMonth": "2020-03",
+            "expansionMonths": 2,
+            "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+          },
+          "signalDate": "2020-06-01",
+          "signalMonth": "2020-05",
+          "leadLagWeeks": 11.4,
+          "relativeToBottom": "after",
+          "fired": true,
+          "whipsawCount": 2,
+          "whipsaws": [
+            {
+              "startMonth": "2020-03",
+              "startKnownOn": "2020-04-01",
+              "maxState": "buy-signal",
+              "endMonth": "2020-06",
+              "endKnownOn": "2020-07-01",
+              "reversed": true
+            },
+            {
+              "startMonth": "2020-09",
+              "startKnownOn": "2020-10-01",
+              "maxState": "buy-signal",
+              "endMonth": "2020-10",
+              "endKnownOn": "2020-11-02",
+              "reversed": true
+            }
+          ]
+        },
+        {
+          "window": "2024 cycle",
+          "cutStart": "2024-09-18",
+          "windowEnd": "2025-12-31",
+          "bottomDefinition": "Lowest blockchain.com daily close from the 2024-09-18 first cut through 2025-12-31. The lower 2024-09-07 close is outside this post-cut window.",
+          "bottom": {
+            "date": "2024-10-11",
+            "close": 60269.24,
+            "source": "history.json blockchain.com daily USD closes"
+          },
+          "firstWatch": {
+            "month": "2024-09",
+            "knownOn": "2024-10-01",
+            "state": "watch",
+            "prevState": "neutral",
+            "rate": 5.13,
+            "pivotMonth": "2024-09",
+            "expansionMonths": 0,
+            "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+          },
+          "firstBuySignal": null,
+          "signalDate": null,
+          "signalMonth": null,
+          "leadLagWeeks": null,
+          "relativeToBottom": null,
+          "fired": false,
+          "whipsawCount": 2,
+          "whipsaws": [
+            {
+              "startMonth": "2024-09",
+              "startKnownOn": "2024-10-01",
+              "maxState": "watch",
+              "endMonth": "2025-02",
+              "endKnownOn": "2025-03-03",
+              "reversed": true
+            },
+            {
+              "startMonth": "2025-09",
+              "startKnownOn": "2025-10-01",
+              "maxState": "buy-signal",
+              "endMonth": "2026-09",
+              "endKnownOn": "2026-10-01",
+              "reversed": true
+            }
+          ]
+        }
+      ]
+    },
+    "M2SL": {
+      "liquidity": "M2SL",
+      "events": [
+        {
+          "month": "2015-01",
+          "knownOn": "2015-02-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.11,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-02",
+          "knownOn": "2015-03-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.11,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-03",
+          "knownOn": "2015-04-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.11,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-04",
+          "knownOn": "2015-05-18",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.12,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-05",
+          "knownOn": "2015-06-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.12,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-06",
+          "knownOn": "2015-07-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.13,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-07",
+          "knownOn": "2015-08-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.13,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-08",
+          "knownOn": "2015-09-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.14,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-09",
+          "knownOn": "2015-10-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.14,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-10",
+          "knownOn": "2015-11-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.12,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-11",
+          "knownOn": "2015-12-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.12,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2015-12",
+          "knownOn": "2016-01-19",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.24,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-01",
+          "knownOn": "2016-02-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.34,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-02",
+          "knownOn": "2016-03-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.38,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-03",
+          "knownOn": "2016-04-18",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.36,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-04",
+          "knownOn": "2016-05-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.37,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-05",
+          "knownOn": "2016-06-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.37,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-06",
+          "knownOn": "2016-07-18",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.38,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-07",
+          "knownOn": "2016-08-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.39,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-08",
+          "knownOn": "2016-09-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-09",
+          "knownOn": "2016-10-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-10",
+          "knownOn": "2016-11-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-11",
+          "knownOn": "2016-12-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.41,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2016-12",
+          "knownOn": "2017-01-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.54,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-01",
+          "knownOn": "2017-02-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.65,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-02",
+          "knownOn": "2017-03-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.66,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-03",
+          "knownOn": "2017-04-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.79,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-04",
+          "knownOn": "2017-05-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.9,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-05",
+          "knownOn": "2017-06-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.91,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-06",
+          "knownOn": "2017-07-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.04,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-07",
+          "knownOn": "2017-08-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.15,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-08",
+          "knownOn": "2017-09-18",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.16,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-09",
+          "knownOn": "2017-10-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.15,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-10",
+          "knownOn": "2017-11-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.15,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-11",
+          "knownOn": "2017-12-18",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.16,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2017-12",
+          "knownOn": "2018-01-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.3,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-01",
+          "knownOn": "2018-02-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.41,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-02",
+          "knownOn": "2018-03-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.42,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-03",
+          "knownOn": "2018-04-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.51,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-04",
+          "knownOn": "2018-05-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.69,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-05",
+          "knownOn": "2018-06-18",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.7,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-06",
+          "knownOn": "2018-07-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.82,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-07",
+          "knownOn": "2018-08-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.91,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-08",
+          "knownOn": "2018-09-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.91,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-09",
+          "knownOn": "2018-10-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.95,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-10",
+          "knownOn": "2018-11-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.19,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-11",
+          "knownOn": "2018-12-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.2,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2018-12",
+          "knownOn": "2019-01-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.27,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-01",
+          "knownOn": "2019-02-19",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-02",
+          "knownOn": "2019-03-18",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-03",
+          "knownOn": "2019-04-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.41,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-04",
+          "knownOn": "2019-05-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.42,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-05",
+          "knownOn": "2019-06-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.39,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-06",
+          "knownOn": "2019-07-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.38,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-07",
+          "knownOn": "2019-08-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.4,
+          "pivotMonth": null,
+          "expansionMonths": 0,
+          "reason": "No confirmed easing pivot"
+        },
+        {
+          "month": "2019-08",
+          "knownOn": "2019-09-16",
+          "state": "watch",
+          "prevState": "neutral",
+          "rate": 2.13,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2019-09",
+          "knownOn": "2019-10-16",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 2.04,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 1,
+          "reason": "Fed funds falling; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2019-10",
+          "knownOn": "2019-11-18",
+          "state": "buy-signal",
+          "prevState": "watch",
+          "rate": 1.83,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 2,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2019-11",
+          "knownOn": "2019-12-16",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 1.55,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 3,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2019-12",
+          "knownOn": "2020-01-16",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 1.55,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 4,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-01",
+          "knownOn": "2020-02-18",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.55,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 5,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-02",
+          "knownOn": "2020-03-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.58,
+          "pivotMonth": "2019-08",
+          "expansionMonths": 6,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-03",
+          "knownOn": "2020-04-16",
+          "state": "watch",
+          "prevState": "neutral",
+          "rate": 0.65,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2020-04",
+          "knownOn": "2020-05-18",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 0.05,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 1,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2020-05",
+          "knownOn": "2020-06-16",
+          "state": "buy-signal",
+          "prevState": "watch",
+          "rate": 0.05,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 2,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-06",
+          "knownOn": "2020-07-16",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 3,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-07",
+          "knownOn": "2020-08-17",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 4,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-08",
+          "knownOn": "2020-09-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.1,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 5,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-09",
+          "knownOn": "2020-10-16",
+          "state": "buy-signal",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 6,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-10",
+          "knownOn": "2020-11-16",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 7,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-11",
+          "knownOn": "2020-12-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 8,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2020-12",
+          "knownOn": "2021-01-19",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 9,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-01",
+          "knownOn": "2021-02-16",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 10,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-02",
+          "knownOn": "2021-03-23",
+          "state": "buy-signal",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 11,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-03",
+          "knownOn": "2021-04-27",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 0.07,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 12,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-04",
+          "knownOn": "2021-05-25",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.07,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 13,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-05",
+          "knownOn": "2021-06-22",
+          "state": "buy-signal",
+          "prevState": "neutral",
+          "rate": 0.06,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 14,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-06",
+          "knownOn": "2021-07-27",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 15,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-07",
+          "knownOn": "2021-08-24",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.1,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 16,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-08",
+          "knownOn": "2021-09-28",
+          "state": "buy-signal",
+          "prevState": "neutral",
+          "rate": 0.09,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 17,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-09",
+          "knownOn": "2021-10-26",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 18,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-10",
+          "knownOn": "2021-11-23",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 19,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-11",
+          "knownOn": "2021-12-28",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 20,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2021-12",
+          "knownOn": "2022-01-25",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 21,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-01",
+          "knownOn": "2022-02-22",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 22,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-02",
+          "knownOn": "2022-03-22",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 23,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-03",
+          "knownOn": "2022-04-26",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.2,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 24,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2022-04",
+          "knownOn": "2022-05-24",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2022-05",
+          "knownOn": "2022-06-28",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 0.77,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2022-06",
+          "knownOn": "2022-07-26",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.21,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2022-07",
+          "knownOn": "2022-08-23",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 1.68,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 1,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-08",
+          "knownOn": "2022-09-27",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-09",
+          "knownOn": "2022-10-25",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 2.56,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-10",
+          "knownOn": "2022-11-22",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 3.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-11",
+          "knownOn": "2022-12-27",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 3.78,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2022-12",
+          "knownOn": "2023-01-24",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.1,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-01",
+          "knownOn": "2023-02-28",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-02",
+          "knownOn": "2023-03-28",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.57,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-03",
+          "knownOn": "2023-04-25",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.65,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-04",
+          "knownOn": "2023-05-23",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.83,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-05",
+          "knownOn": "2023-06-27",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.06,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 1,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-06",
+          "knownOn": "2023-07-25",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.08,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-07",
+          "knownOn": "2023-08-22",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.12,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-08",
+          "knownOn": "2023-09-26",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-09",
+          "knownOn": "2023-10-24",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-10",
+          "knownOn": "2023-11-28",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-11",
+          "knownOn": "2023-12-26",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 1,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2023-12",
+          "knownOn": "2024-01-23",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 2,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-01",
+          "knownOn": "2024-02-27",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 3,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-02",
+          "knownOn": "2024-03-26",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 4,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-03",
+          "knownOn": "2024-04-23",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 5,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-04",
+          "knownOn": "2024-05-28",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 0,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-05",
+          "knownOn": "2024-06-25",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 1,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-06",
+          "knownOn": "2024-07-23",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 2,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-07",
+          "knownOn": "2024-08-27",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 3,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-08",
+          "knownOn": "2024-09-24",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 5.33,
+          "pivotMonth": "2020-03",
+          "expansionMonths": 4,
+          "reason": "Easing regime ended after the rate rose above the prior peak"
+        },
+        {
+          "month": "2024-09",
+          "knownOn": "2024-10-22",
+          "state": "watch",
+          "prevState": "neutral",
+          "rate": 5.13,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2024-10",
+          "knownOn": "2024-11-26",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 4.83,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 1,
+          "reason": "Fed funds falling; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2024-11",
+          "knownOn": "2024-12-24",
+          "state": "buy-signal",
+          "prevState": "watch",
+          "rate": 4.64,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 2,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2024-12",
+          "knownOn": "2025-01-28",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 4.48,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 3,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-01",
+          "knownOn": "2025-02-25",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 4,
+          "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-02",
+          "knownOn": "2025-03-25",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 5,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-03",
+          "knownOn": "2025-04-22",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 6,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-04",
+          "knownOn": "2025-05-27",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 7,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-05",
+          "knownOn": "2025-06-24",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 8,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-06",
+          "knownOn": "2025-07-22",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 9,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-07",
+          "knownOn": "2025-08-26",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 10,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-08",
+          "knownOn": "2025-09-23",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 4.33,
+          "pivotMonth": "2024-09",
+          "expansionMonths": 11,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-09",
+          "knownOn": "2025-10-28",
+          "state": "watch",
+          "prevState": "neutral",
+          "rate": 4.22,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 0,
+          "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+        },
+        {
+          "month": "2025-10",
+          "knownOn": "2025-11-25",
+          "state": "watch",
+          "prevState": "watch",
+          "rate": 4.09,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 1,
+          "reason": "Fed funds falling; Liquidity proxy up one month after the pivot"
+        },
+        {
+          "month": "2025-11",
+          "knownOn": "2025-12-23",
+          "state": "buy-signal",
+          "prevState": "watch",
+          "rate": 3.88,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 2,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2025-12",
+          "knownOn": "2026-01-27",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.72,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 3,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-01",
+          "knownOn": "2026-02-24",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.64,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 4,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-02",
+          "knownOn": "2026-03-24",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.64,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 5,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-03",
+          "knownOn": "2026-04-28",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.64,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 6,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-04",
+          "knownOn": "2026-05-26",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.64,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 7,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-05",
+          "knownOn": "2026-06-23",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.63,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 8,
+          "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-06",
+          "knownOn": "2026-07-28",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.63,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 9,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-07",
+          "knownOn": "2026-08-25",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.63,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 10,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-08",
+          "knownOn": "2026-09-22",
+          "state": "buy-signal",
+          "prevState": "buy-signal",
+          "rate": 3.63,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 11,
+          "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-09",
+          "knownOn": "2026-10-27",
+          "state": "neutral",
+          "prevState": "buy-signal",
+          "rate": 3.75,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 12,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-10",
+          "knownOn": "2026-11-24",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 3.88,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 13,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        },
+        {
+          "month": "2026-11",
+          "knownOn": "2026-12-22",
+          "state": "neutral",
+          "prevState": "neutral",
+          "rate": 3.88,
+          "pivotMonth": "2025-09",
+          "expansionMonths": 14,
+          "reason": "Fed funds is neither falling nor at a cycle low; Liquidity proxy up two consecutive months after the pivot"
+        }
+      ],
+      "episodes": [
+        {
+          "startMonth": "2019-08",
+          "startKnownOn": "2019-09-16",
+          "maxState": "buy-signal",
+          "endMonth": "2019-12",
+          "endKnownOn": "2020-01-16",
+          "reversed": true
+        },
+        {
+          "startMonth": "2020-03",
+          "startKnownOn": "2020-04-16",
+          "maxState": "buy-signal",
+          "endMonth": "2020-06",
+          "endKnownOn": "2020-07-16",
+          "reversed": true
+        },
+        {
+          "startMonth": "2020-09",
+          "startKnownOn": "2020-10-16",
+          "maxState": "buy-signal",
+          "endMonth": "2020-10",
+          "endKnownOn": "2020-11-16",
+          "reversed": true
+        },
+        {
+          "startMonth": "2021-02",
+          "startKnownOn": "2021-03-23",
+          "maxState": "buy-signal",
+          "endMonth": "2021-04",
+          "endKnownOn": "2021-05-25",
+          "reversed": true
+        },
+        {
+          "startMonth": "2021-05",
+          "startKnownOn": "2021-06-22",
+          "maxState": "buy-signal",
+          "endMonth": "2021-06",
+          "endKnownOn": "2021-07-27",
+          "reversed": true
+        },
+        {
+          "startMonth": "2021-08",
+          "startKnownOn": "2021-09-28",
+          "maxState": "buy-signal",
+          "endMonth": "2021-10",
+          "endKnownOn": "2021-11-23",
+          "reversed": true
+        },
+        {
+          "startMonth": "2024-09",
+          "startKnownOn": "2024-10-22",
+          "maxState": "buy-signal",
+          "endMonth": "2025-02",
+          "endKnownOn": "2025-03-25",
+          "reversed": true
+        },
+        {
+          "startMonth": "2025-09",
+          "startKnownOn": "2025-10-28",
+          "maxState": "buy-signal",
+          "endMonth": "2026-09",
+          "endKnownOn": "2026-10-27",
+          "reversed": true
+        }
+      ],
+      "whipsawCount2015Present": 8,
+      "windows": [
+        {
+          "window": "2020 cycle",
+          "cutStart": "2020-03-01",
+          "windowEnd": "2020-12-31",
+          "bottomDefinition": "Lowest blockchain.com daily close in calendar 2020. In history.json that close is 2020-03-13.",
+          "bottom": {
+            "date": "2020-03-13",
+            "close": 4830.21,
+            "source": "history.json blockchain.com daily USD closes"
+          },
+          "firstWatch": {
+            "month": "2020-03",
+            "knownOn": "2020-04-16",
+            "state": "watch",
+            "prevState": "neutral",
+            "rate": 0.65,
+            "pivotMonth": "2020-03",
+            "expansionMonths": 0,
+            "reason": "Fed funds falling; Fed funds at a trailing cycle low; Liquidity proxy has not expanded after the pivot"
+          },
+          "firstBuySignal": {
+            "month": "2020-05",
+            "knownOn": "2020-06-16",
+            "state": "buy-signal",
+            "prevState": "watch",
+            "rate": 0.05,
+            "pivotMonth": "2020-03",
+            "expansionMonths": 2,
+            "reason": "Fed funds at a trailing cycle low; Liquidity proxy up two consecutive months after the pivot"
+          },
+          "signalDate": "2020-06-16",
+          "signalMonth": "2020-05",
+          "leadLagWeeks": 13.6,
+          "relativeToBottom": "after",
+          "fired": true,
+          "whipsawCount": 2,
+          "whipsaws": [
+            {
+              "startMonth": "2020-03",
+              "startKnownOn": "2020-04-16",
+              "maxState": "buy-signal",
+              "endMonth": "2020-06",
+              "endKnownOn": "2020-07-16",
+              "reversed": true
+            },
+            {
+              "startMonth": "2020-09",
+              "startKnownOn": "2020-10-16",
+              "maxState": "buy-signal",
+              "endMonth": "2020-10",
+              "endKnownOn": "2020-11-16",
+              "reversed": true
+            }
+          ]
+        },
+        {
+          "window": "2024 cycle",
+          "cutStart": "2024-09-18",
+          "windowEnd": "2025-12-31",
+          "bottomDefinition": "Lowest blockchain.com daily close from the 2024-09-18 first cut through 2025-12-31. The lower 2024-09-07 close is outside this post-cut window.",
+          "bottom": {
+            "date": "2024-10-11",
+            "close": 60269.24,
+            "source": "history.json blockchain.com daily USD closes"
+          },
+          "firstWatch": {
+            "month": "2024-09",
+            "knownOn": "2024-10-22",
+            "state": "watch",
+            "prevState": "neutral",
+            "rate": 5.13,
+            "pivotMonth": "2024-09",
+            "expansionMonths": 0,
+            "reason": "Fed funds falling; Liquidity proxy has not expanded after the pivot"
+          },
+          "firstBuySignal": {
+            "month": "2024-11",
+            "knownOn": "2024-12-24",
+            "state": "buy-signal",
+            "prevState": "watch",
+            "rate": 4.64,
+            "pivotMonth": "2024-09",
+            "expansionMonths": 2,
+            "reason": "Fed funds falling; Liquidity proxy up two consecutive months after the pivot"
+          },
+          "signalDate": "2024-12-24",
+          "signalMonth": "2024-11",
+          "leadLagWeeks": 10.6,
+          "relativeToBottom": "after",
+          "fired": true,
+          "whipsawCount": 2,
+          "whipsaws": [
+            {
+              "startMonth": "2024-09",
+              "startKnownOn": "2024-10-22",
+              "maxState": "buy-signal",
+              "endMonth": "2025-02",
+              "endKnownOn": "2025-03-25",
+              "reversed": true
+            },
+            {
+              "startMonth": "2025-09",
+              "startKnownOn": "2025-10-28",
+              "maxState": "buy-signal",
+              "endMonth": "2026-09",
+              "endKnownOn": "2026-10-27",
+              "reversed": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

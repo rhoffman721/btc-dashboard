@@ -1,0 +1,41 @@
+name: Update macro indicators
+on:
+  schedule:
+    # FEDFUNDS for the prior month is usually out on the first business day.
+    - cron: "20 15 3 * *"
+    # M2SL is usually released on the fourth Tuesday; this pass picks it up.
+    - cron: "20 15 27 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: macro
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch FRED series
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 scripts/fetch_macro.py
+      - name: Commit if changed
+        run: |
+          git config user.name "quotes-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add macro.json
+          if git diff --cached --quiet; then
+            echo "macro.json unchanged"
+            exit 0
+          fi
+          git commit -m "Update macro indicators"
+          for i in 1 2 3 4 5 6; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push rejected, retry $i"
+            git pull --rebase origin main
+            sleep $((i * 2))
+          done
+          echo "could not publish macro.json" >&2
+          exit 1
